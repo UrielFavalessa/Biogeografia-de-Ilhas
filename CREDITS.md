@@ -6,10 +6,10 @@ público ou estão sob licenças livres, adequadas para uso acadêmico. Os gráf
 
 | Arquivo | Uso no slide | Fonte (Wikimedia Commons) | Autor | Licença |
 |---|---|---|---|---|
-| `atol_pacifico.jpg` | 1 (capa) e 2 — ilha oceânica | [Fakahina Atoll (ISS006-E-37917).jpg](https://commons.wikimedia.org/wiki/File:Fakahina_Atoll_(ISS006-E-37917).jpg) | NASA/International Space Station Crew | Public domain |
+| `ilha_andros.jpg` | 1 (capa) | [ISS063-E-32223 Andros.jpg](https://commons.wikimedia.org/wiki/File:ISS063-E-32223_Andros.jpg) | NASA / tripulação da ISS | Public domain |
+| `atol_pacifico.jpg` | 2 — ilha oceânica | [Fakahina Atoll (ISS006-E-37917).jpg](https://commons.wikimedia.org/wiki/File:Fakahina_Atoll_(ISS006-E-37917).jpg) | NASA/International Space Station Crew | Public domain |
 | `fragmento_matriz.jpg` | 2 — ilha de habitat | [Amazon deforestation 20000730.jpg](https://commons.wikimedia.org/wiki/File:Amazon_deforestation_20000730.jpg) | NASA | Public domain |
 | `mangrove_aerial.jpg` | 5 — manguezais da Flórida | [AERIAL VIEW OF THE MINGLED LAND- AND SEA-SCAPE AT THE SOUTHERNMOST TIP OF FLORIDA, MANGROVE SWAMPS AND BEGINNING OF... - NARA - 548603.jpg](https://commons.wikimedia.org/wiki/File:AERIAL_VIEW_OF_THE_MINGLED_LAND-_AND_SEA-SCAPE_AT_THE_SOUTHERNMOST_TIP_OF_FLORIDA,_MANGROVE_SWAMPS_AND_BEGINNING_OF..._-_NARA_-_548603.jpg) | Flip Schulke | Public domain |
-| `mangrove_keys.jpg` | reserva / alternativa | [LUXURIANT STAND OF MANGROVES NEAR BIG PINE KEY IN THE LOWER FLORIDA KEYS. MANGROVES, IMPORTANT TO THE ECOSYSTEM OF... - NARA - 548787.jpg](https://commons.wikimedia.org/wiki/File:LUXURIANT_STAND_OF_MANGROVES_NEAR_BIG_PINE_KEY_IN_THE_LOWER_FLORIDA_KEYS._MANGROVES,_IMPORTANT_TO_THE_ECOSYSTEM_OF..._-_NARA_-_548787.jpg) | Flip Schulke | Public domain |
 | `sapo_touro.jpg` | 8 — espécie exótica | [Cane Toad (Rhinella marina) juvenile (10348677804).jpg](https://commons.wikimedia.org/wiki/File:Cane_Toad_(Rhinella_marina)_juvenile_(10348677804).jpg) | Bernard DUPONT from FRANCE | CC BY-SA 2.0 |
 | `morcego.jpg` | 9 — pilar 3 | [Artibeus jamaicensis 177067828.jpg](https://commons.wikimedia.org/wiki/File:Artibeus_jamaicensis_177067828.jpg) | Kai Squires | CC BY 4.0 |
 | `gastropode.jpg` | 7 — gastrópodes | [Littoraria angulifera (mangrove periwinkle) (Cayo Costa Island, Florida, USA) 1 (24317580895).jpg](https://commons.wikimedia.org/wiki/File:Littoraria_angulifera_(mangrove_periwinkle)_(Cayo_Costa_Island,_Florida,_USA)_1_(24317580895).jpg) | James St. John | CC BY 2.0 |

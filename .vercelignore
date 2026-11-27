@@ -1,0 +1,3 @@
+# arquivos de build — o deploy publica apenas o deck
+build.py
+index.template.html

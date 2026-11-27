@@ -120,7 +120,7 @@ def svg_equilibrio() -> str:
     parts.append(txt(X(7), Y(I_near(7)) - 11, "I · ilha próxima", 13, TURQUESA, "middle", 600))
     parts.append(txt(X(7), Y(I_far(7)) - 11, "I · ilha distante", 13, TURQUESA, "middle", 600, opacity="0.9"))
     parts.append(txt(X(31), Y(E_peq(31)) - 12, "E · ilha pequena", 13, CORAL, "middle", 600))
-    parts.append(txt(X(31), Y(E_gra(31)) + 22, "E · ilha grande", 13, CORAL, "middle", 600))
+    parts.append(txt(X(31), Y(E_gra(31)) + 44, "E · ilha grande", 13, CORAL, "middle", 600))
 
     # pontos de equilíbrio
     for s, nome, marca in eq:
@@ -129,7 +129,7 @@ def svg_equilibrio() -> str:
         if marca:
             parts.append(f'<line x1="{px:.1f}" y1="{py:.1f}" x2="{px:.1f}" y2="{y1}" '
                          f'stroke="{CORAL}" stroke-width="1.4" stroke-dasharray="4 4"/>')
-            parts.append(txt(px, y1 + 26, f"S* {marca}", 13, AZUL, "middle", 700))
+            parts.append(txt(px, y1 + 42, f"S* {marca}", 13, AZUL, "middle", 700))
         parts.append(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="6" fill="{CORAL}" '
                      f'stroke="{PAPEL}" stroke-width="2.2"/>')
 
@@ -258,7 +258,7 @@ def svg_recolonizacao() -> str:
     # ilha mais distante
     parts.append(polyline(colonize(150, 11.5, 0.5, 0.1), stroke=CORAL,
                           stroke_width="3.4", stroke_linecap="round"))
-    parts.append(txt(X(704), Y(11.5) + 44, "ilha mais distante", 12.5, CORAL, "end", 700))
+    parts.append(txt(X(704), Y(11.5) + 52, "ilha mais distante", 12.5, CORAL, "end", 700))
 
     # eixos labels
     parts.append(txt((x0 + x1) / 2, y1 + 44, "Dias após a defaunação", 14, AZUL, "middle", 600))
