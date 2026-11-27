@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Ecologia de Comunidades, Biogeografia de Ilhas e Conservação — UFES</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="vendor/reset.css">
+<link rel="stylesheet" href="vendor/reveal.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+
+<div class="reveal">
+  <div class="slides">
+
+    <!-- ============================ SLIDE 1 · CAPA ============================ -->
+    <section class="dark">
+      <div class="capa">
+        <div>
+          <div class="olho">Seminário · Ecologia 2</div>
+          <h1>Ecologia de Comunidades,<br>Biogeografia de Ilhas<br>e Conservação</h1>
+          <div class="regua"></div>
+          <ul class="nomes">
+            <li>Kaylân dos Santos Oliveira</li>
+            <li>Uriel Favalessa dos Santos</li>
+            <li>Weriques Silva Pereira</li>
+            <li>Wihara Garcia Pereira</li>
+            <li>Willian dos Santos Machado</li>
+          </ul>
+          <p class="turma"><b>Licenciatura em Ciências Biológicas</b> · Ecologia 2 · UFES<br>
+             Professor: <b>Diego Hoffmann</b></p>
+        </div>
+        <figure class="foto">
+          <img src="assets/atol_pacifico.jpg" alt="Atóil oceânico visto do espaço">
+          <figcaption>Atóil de Fakahina, arquipélago de Tuamotu (Pacífico) — o isolamento
+            oceânico em escala real. Foto: NASA / tripulação da ISS · domínio público</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ======================= SLIDE 2 · PROBLEMATIZAÇÃO ====================== -->
+    <section>
+      <div class="kicker">Bloco 1 <span class="tempo">· 00:00–05:00 · Problematização e ecologia de comunidades</span></div>
+      <h2>O que faz uma ilha ser uma ilha?</h2>
+
+      <div class="pergunta">“Por que a riqueza de espécies varia de forma tão drástica entre diferentes locais do planeta?”</div>
+
+      <div class="grid-2" style="margin-top:20px">
+        <div class="card foto-card">
+          <div class="photo">
+            <img src="assets/atol_pacifico.jpg" alt="Atóil oceânico">
+            <span class="rotulo">Ilha oceânica</span>
+          </div>
+          <div class="corpo">
+            <p><b>Barreira aquática rígida.</b> O oceano isola de forma intensa a maioria dos
+            organismos terrestres: a chegada depende quase só de dispersão ativa.</p>
+          </div>
+        </div>
+
+        <div class="card foto-card">
+          <div class="photo matriz">
+            <img src="assets/fragmento_matriz.jpg" alt="Fragmentos florestais em matriz agrícola">
+            <span class="rotulo">Ilha de habitat</span>
+          </div>
+          <div class="corpo">
+            <p><b>Matriz permeável.</b> Lago, montanha, caverna ou fragmento florestal em meio a
+            pastagem e cidade também funcionam como ilhas — com barreiras de graus variados.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="notas-rodape">
+        Ilha = descontinuidade do habitat adequado · processos demográficos e estocásticos
+        <span class="credito-foto">Fotos: NASA · domínio público</span>
+      </div>
+    </section>
+
+    <!-- ========================= SLIDE 3 · ANALOGIA =========================== -->
+    <section>
+      <div class="kicker">Bloco 2 <span class="tempo">· 05:00–12:00 · Da intuição ao modelo teórico</span></div>
+      <h2>Da festa à equação: a intuição por trás do modelo</h2>
+      <p class="lead">Antes das curvas, uma analogia cotidiana — e a lógica de forças opostas
+        que MacArthur e Wilson formalizaram em 1963 e 1967.</p>
+
+      <div class="analogia">
+        <div class="par">
+          <div class="origem">Distância da casa</div>
+          <div class="destino">Isolamento da ilha <span class="seta">→</span> <span class="simb">I</span></div>
+          <div class="sub">Casa longe = poucas chegadas de convidados novos por hora.</div>
+        </div>
+        <div class="par">
+          <div class="origem">Tamanho da casa</div>
+          <div class="destino">Área da ilha <span class="seta">→</span> <span class="simb">E</span></div>
+          <div class="sub">Espaço apertado = desconforto maior e saídas mais rápidas.</div>
+        </div>
+        <div class="par">
+          <div class="origem">Lotação constante</div>
+          <div class="destino">Riqueza de equilíbrio <span class="seta">→</span> <span class="simb">S*</span></div>
+          <div class="sub">O total estabiliza quando a taxa de entrada iguala a de saída.</div>
+        </div>
+        <div class="par">
+          <div class="origem">Troca de convidados</div>
+          <div class="destino">Renovação de espécies <span class="seta">→</span> <span class="simb">T*</span></div>
+          <div class="sub">O número fica, mas as pessoas dentro da casa mudam sempre.</div>
+        </div>
+      </div>
+
+      <div class="notas-rodape">
+        Chegada de convidados = <b>imigração (I)</b> · Saída = <b>extinção local (E)</b> — a festa
+        estabiliza quando as duas taxas se igualam, mesmo com pessoas sempre circulando.
+      </div>
+    </section>
+
+    <!-- ====================== SLIDE 4 · MODELO M & W ========================== -->
+    <section>
+      <div class="kicker">Bloco 2 <span class="tempo">· 05:00–12:00 · Modelo de equilíbrio dinâmico</span></div>
+      <h2>Modelo de equilíbrio dinâmico — MacArthur &amp; Wilson (1967)</h2>
+
+      <div class="grid-2-60" style="margin-top:8px">
+        <div>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 470" class="grafico" role="img" aria-label="Curvas de imigração e extinção do modelo de equilíbrio dinâmico"><line x1="78" y1="52" x2="78" y2="372" stroke="#0A2540" stroke-width="1.6"/><line x1="78" y1="372" x2="648" y2="372" stroke="#0A2540" stroke-width="1.6"/><polygon points="78.0,52.0 81.3,59.3 74.7,59.3" fill="#0A2540"/><polygon points="648.0,372.0 640.7,375.3 640.7,368.7" fill="#0A2540"/><text x="363.0" y="448" font-size="14" fill="#0A2540" text-anchor="middle" font-weight="600">Riqueza de espécies (S)</text><text x="22" y="212.0" font-size="14" fill="#0A2540" text-anchor="middle" font-weight="600" transform="rotate(-90 22 212.0)">Taxa  (I  ou  E)</text><polyline points="78.0,67.2 83.9,76.2 89.9,85.0 95.8,93.5 101.8,101.7 107.7,109.7 113.6,117.4 119.6,125.0 125.5,132.3 131.4,139.4 137.4,146.2 143.3,152.9 149.2,159.4 155.2,165.7 161.1,171.8 167.1,177.7 173.0,183.4 178.9,189.0 184.9,194.4 190.8,199.6 196.8,204.7 202.7,209.7 208.6,214.5 214.6,219.1 220.5,223.7 226.4,228.0 232.4,232.3 238.3,236.4 244.2,240.4 250.2,244.3 256.1,248.1 262.1,251.8 268.0,255.3 273.9,258.8 279.9,262.1 285.8,265.4 291.8,268.5 297.7,271.6 303.6,274.5 309.6,277.4 315.5,280.2 321.4,282.9 327.4,285.6 333.3,288.1 339.2,290.6 345.2,293.0 351.1,295.3 357.1,297.6 363.0,299.8 368.9,301.9 374.9,304.0 380.8,306.0 386.8,308.0 392.7,309.9 398.6,311.7 404.6,313.5 410.5,315.2 416.4,316.9 422.4,318.5 428.3,320.1 434.2,321.6 440.2,323.1 446.1,324.6 452.1,326.0 458.0,327.3 463.9,328.6 469.9,329.9 475.8,331.2 481.8,332.4 487.7,333.5 493.6,334.7 499.6,335.8 505.5,336.9 511.4,337.9 517.4,338.9 523.3,339.9 529.2,340.8 535.2,341.7 541.1,342.6 547.1,343.5 553.0,344.4 558.9,345.2 564.9,346.0 570.8,346.7 576.8,347.5 582.7,348.2 588.6,348.9 594.6,349.6 600.5,350.3 606.4,350.9 612.4,351.5 618.3,352.1 624.2,352.7 630.2,353.3 636.1,353.8 642.1,354.4 648.0,354.9" fill="none" stroke="#00A896" stroke-width="3.4" stroke-linecap="round" opacity="1.0"/><polyline points="78.0,204.4 83.9,209.3 89.9,214.1 95.8,218.8 101.8,223.3 107.7,227.7 113.6,232.0 119.6,236.1 125.5,240.1 131.4,244.0 137.4,247.8 143.3,251.5 149.2,255.1 155.2,258.5 161.1,261.9 167.1,265.1 173.0,268.3 178.9,271.3 184.9,274.3 190.8,277.2 196.8,280.0 202.7,282.7 208.6,285.4 214.6,287.9 220.5,290.4 226.4,292.8 232.4,295.2 238.3,297.4 244.2,299.6 250.2,301.8 256.1,303.9 262.1,305.9 268.0,307.8 273.9,309.7 279.9,311.6 285.8,313.3 291.8,315.1 297.7,316.8 303.6,318.4 309.6,320.0 315.5,321.5 321.4,323.0 327.4,324.5 333.3,325.9 339.2,327.2 345.2,328.5 351.1,329.8 357.1,331.1 363.0,332.3 368.9,333.5 374.9,334.6 380.8,335.7 386.8,336.8 392.7,337.8 398.6,338.8 404.6,339.8 410.5,340.8 416.4,341.7 422.4,342.6 428.3,343.4 434.2,344.3 440.2,345.1 446.1,345.9 452.1,346.7 458.0,347.4 463.9,348.2 469.9,348.9 475.8,349.5 481.8,350.2 487.7,350.8 493.6,351.5 499.6,352.1 505.5,352.7 511.4,353.2 517.4,353.8 523.3,354.3 529.2,354.9 535.2,355.4 541.1,355.9 547.1,356.3 553.0,356.8 558.9,357.2 564.9,357.7 570.8,358.1 576.8,358.5 582.7,358.9 588.6,359.3 594.6,359.7 600.5,360.0 606.4,360.4 612.4,360.7 618.3,361.1 624.2,361.4 630.2,361.7 636.1,362.0 642.1,362.3 648.0,362.6" fill="none" stroke="#00A896" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="7 5" opacity="0.75"/><polyline points="78.0,356.8 83.9,356.4 89.9,356.0 95.8,355.6 101.8,355.2 107.7,354.7 113.6,354.3 119.6,353.8 125.5,353.4 131.4,352.9 137.4,352.4 143.3,351.9 149.2,351.4 155.2,350.9 161.1,350.4 167.1,349.8 173.0,349.3 178.9,348.7 184.9,348.1 190.8,347.5 196.8,346.9 202.7,346.2 208.6,345.6 214.6,344.9 220.5,344.2 226.4,343.5 232.4,342.8 238.3,342.1 244.2,341.3 250.2,340.5 256.1,339.7 262.1,338.9 268.0,338.1 273.9,337.2 279.9,336.3 285.8,335.4 291.8,334.5 297.7,333.6 303.6,332.6 309.6,331.6 315.5,330.6 321.4,329.5 327.4,328.5 333.3,327.4 339.2,326.2 345.2,325.1 351.1,323.9 357.1,322.7 363.0,321.4 368.9,320.1 374.9,318.8 380.8,317.5 386.8,316.1 392.7,314.7 398.6,313.2 404.6,311.7 410.5,310.2 416.4,308.6 422.4,307.0 428.3,305.4 434.2,303.7 440.2,302.0 446.1,300.2 452.1,298.4 458.0,296.5 463.9,294.6 469.9,292.7 475.8,290.6 481.8,288.6 487.7,286.5 493.6,284.3 499.6,282.1 505.5,279.8 511.4,277.5 517.4,275.1 523.3,272.6 529.2,270.1 535.2,267.5 541.1,264.9 547.1,262.2 553.0,259.4 558.9,256.6 564.9,253.6 570.8,250.6 576.8,247.6 582.7,244.4 588.6,241.2 594.6,237.9 600.5,234.5 606.4,231.0 612.4,227.4 618.3,223.8 624.2,220.0 630.2,216.2 636.1,212.2 642.1,208.2 648.0,204.0" fill="none" stroke="#E0A96D" stroke-width="3.4" stroke-linecap="round" opacity="1.0"/><polyline points="78.0,367.4 83.9,367.3 89.9,367.2 95.8,367.1 101.8,366.9 107.7,366.8 113.6,366.7 119.6,366.6 125.5,366.4 131.4,366.3 137.4,366.1 143.3,366.0 149.2,365.8 155.2,365.7 161.1,365.5 167.1,365.3 173.0,365.2 178.9,365.0 184.9,364.8 190.8,364.6 196.8,364.5 202.7,364.3 208.6,364.1 214.6,363.9 220.5,363.7 226.4,363.5 232.4,363.2 238.3,363.0 244.2,362.8 250.2,362.6 256.1,362.3 262.1,362.1 268.0,361.8 273.9,361.6 279.9,361.3 285.8,361.0 291.8,360.8 297.7,360.5 303.6,360.2 309.6,359.9 315.5,359.6 321.4,359.3 327.4,358.9 333.3,358.6 339.2,358.3 345.2,357.9 351.1,357.6 357.1,357.2 363.0,356.8 368.9,356.4 374.9,356.0 380.8,355.6 386.8,355.2 392.7,354.8 398.6,354.4 404.6,353.9 410.5,353.5 416.4,353.0 422.4,352.5 428.3,352.0 434.2,351.5 440.2,351.0 446.1,350.5 452.1,349.9 458.0,349.4 463.9,348.8 469.9,348.2 475.8,347.6 481.8,347.0 487.7,346.3 493.6,345.7 499.6,345.0 505.5,344.3 511.4,343.6 517.4,342.9 523.3,342.2 529.2,341.4 535.2,340.7 541.1,339.9 547.1,339.1 553.0,338.2 558.9,337.4 564.9,336.5 570.8,335.6 576.8,334.7 582.7,333.7 588.6,332.8 594.6,331.8 600.5,330.7 606.4,329.7 612.4,328.6 618.3,327.5 624.2,326.4 630.2,325.2 636.1,324.1 642.1,322.9 648.0,321.6" fill="none" stroke="#E0A96D" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="7 5" opacity="0.85"/><text x="161.125" y="160.7571596754113" font-size="13" fill="#00A896" text-anchor="middle" font-weight="600">I · ilha próxima</text><text x="161.125" y="250.8664378214762" font-size="13" fill="#00A896" text-anchor="middle" font-weight="600" opacity="0.9">I · ilha distante</text><text x="446.125" y="288.20616864623634" font-size="13" fill="#E0A96D" text-anchor="middle" font-weight="600">E · ilha pequena</text><text x="446.125" y="372.4618505938709" font-size="13" fill="#E0A96D" text-anchor="middle" font-weight="600">E · ilha grande</text><line x1="336.9" y1="326.7" x2="336.9" y2="372" stroke="#E0A96D" stroke-width="1.4" stroke-dasharray="4 4"/><text x="336.8636942225514" y="398" font-size="13" fill="#0A2540" text-anchor="middle" font-weight="700">S* mín.</text><circle cx="336.9" cy="326.7" r="6" fill="#E0A96D" stroke="#F8F9FA" stroke-width="2.2"/><circle cx="401.4" cy="312.5" r="6" fill="#E0A96D" stroke="#F8F9FA" stroke-width="2.2"/><circle cx="466.8" cy="348.5" r="6" fill="#E0A96D" stroke="#F8F9FA" stroke-width="2.2"/><line x1="531.4" y1="341.2" x2="531.4" y2="372" stroke="#E0A96D" stroke-width="1.4" stroke-dasharray="4 4"/><text x="531.3772527256739" y="398" font-size="13" fill="#0A2540" text-anchor="middle" font-weight="700">S* máx.</text><circle cx="531.4" cy="341.2" r="6" fill="#E0A96D" stroke="#F8F9FA" stroke-width="2.2"/><rect x="398" y="56" width="242" height="64" rx="9" fill="#FFFFFF" stroke="#E0A96D" stroke-width="1.6"/><text x="414" y="78" font-size="13" fill="#0A2540" text-anchor="start" font-weight="700" class="titulo">Equilíbrio dinâmico:</text><text x="414" y="97" font-size="12.5" fill="#5A6B7B" text-anchor="start" font-weight="400">S* é constante, mas as espécies se</text><text x="414" y="113" font-size="12.5" fill="#5A6B7B" text-anchor="start" font-weight="400">trocaram ao longo do tempo (T*)</text></svg>
+          <div class="rodape-grafico">Curvas esquemáticas do modelo clássico · MacArthur &amp; Wilson, 1967</div>
+        </div>
+
+        <div>
+          <ul class="bullets">
+            <li><strong>Imigração (I):</strong> cai com o isolamento. Ilhas próximas do
+              <span class="termo">pool</span> regional recebem mais propágulos — e cada chegada
+              tem menos chance de ser de espécie ainda ausente.</li>
+            <li class="e"><strong>Extinção (E):</strong> cresce com a pressão sobre a área.
+              Ilhas pequenas sustentam populações menores e flutuam mais — e se extinguem mais.</li>
+            <li class="m"><strong>Turnover (T*):</strong> no equilíbrio a riqueza fica constante,
+              mas a identidade das espécies muda continuamente.</li>
+          </ul>
+
+          <div class="card" style="margin-top:6px">
+            <h3>Relação espécie–área</h3>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250" class="grafico" role="img" aria-label="Relação espécie-área em escala logarítmica"><line x1="58.0" y1="30" x2="58.0" y2="192" stroke="#0A2540" stroke-width="1" opacity="0.10"/><text x="58.0" y="209" font-size="11.5" fill="#5A6B7B" text-anchor="middle" font-weight="400">1</text><line x1="178.0" y1="30" x2="178.0" y2="192" stroke="#0A2540" stroke-width="1" opacity="0.10"/><text x="178.0" y="209" font-size="11.5" fill="#5A6B7B" text-anchor="middle" font-weight="400">10</text><line x1="298.0" y1="30" x2="298.0" y2="192" stroke="#0A2540" stroke-width="1" opacity="0.10"/><text x="298.0" y="209" font-size="11.5" fill="#5A6B7B" text-anchor="middle" font-weight="400">100</text><line x1="418.0" y1="30" x2="418.0" y2="192" stroke="#0A2540" stroke-width="1" opacity="0.10"/><text x="418.0" y="209" font-size="11.5" fill="#5A6B7B" text-anchor="middle" font-weight="400">1.000</text><line x1="58" y1="139.1" x2="418" y2="139.1" stroke="#0A2540" stroke-width="1" opacity="0.10"/><text x="50" y="143.12660125467536" font-size="11.5" fill="#5A6B7B" text-anchor="end" font-weight="400">10</text><line x1="58" y1="38.0" x2="418" y2="38.0" stroke="#0A2540" stroke-width="1" opacity="0.10"/><text x="50" y="42.0067924604262" font-size="11.5" fill="#5A6B7B" text-anchor="end" font-weight="400">100</text><line x1="58" y1="30" x2="58" y2="192" stroke="#0A2540" stroke-width="1.5"/><line x1="58" y1="192" x2="418" y2="192" stroke="#0A2540" stroke-width="1.5"/><polyline points="58.0,161.6 61.0,160.8 64.1,160.0 67.1,159.3 70.1,158.5 73.2,157.7 76.2,157.0 79.3,156.2 82.3,155.4 85.3,154.7 88.4,153.9 91.4,153.1 94.4,152.3 97.5,151.6 100.5,150.8 103.6,150.0 106.6,149.3 109.6,148.5 112.7,147.7 115.7,147.0 118.7,146.2 121.8,145.4 124.8,144.7 127.8,143.9 130.9,143.1 133.9,142.4 137.0,141.6 140.0,140.8 143.0,140.1 146.1,139.3 149.1,138.5 152.1,137.8 155.2,137.0 158.2,136.2 161.2,135.5 164.3,134.7 167.3,133.9 170.4,133.2 173.4,132.4 176.4,131.6 179.5,130.9 182.5,130.1 185.5,129.3 188.6,128.5 191.6,127.8 194.7,127.0 197.7,126.2 200.7,125.5 203.8,124.7 206.8,123.9 209.8,123.2 212.9,122.4 215.9,121.6 218.9,120.9 222.0,120.1 225.0,119.3 228.1,118.6 231.1,117.8 234.1,117.0 237.2,116.3 240.2,115.5 243.2,114.7 246.3,114.0 249.3,113.2 252.3,112.4 255.4,111.7 258.4,110.9 261.5,110.1 264.5,109.4 267.5,108.6 270.6,107.8 273.6,107.1 276.6,106.3 279.7,105.5 282.7,104.8 285.8,104.0 288.8,103.2 291.8,102.4 294.9,101.7 297.9,100.9 300.9,100.1 304.0,99.4 307.0,98.6 310.0,97.8 313.1,97.1 316.1,96.3 319.2,95.5 322.2,94.8 325.2,94.0 328.3,93.2 331.3,92.5 334.3,91.7 337.4,90.9 340.4,90.2 343.5,89.4 346.5,88.6 349.5,87.9 352.6,87.1 355.6,86.3 358.6,85.6 361.7,84.8 364.7,84.0 367.7,83.3 370.8,82.5 373.8,81.7 376.9,81.0 379.9,80.2 382.9,79.4 386.0,78.7 389.0,77.9 392.0,77.1 395.1,76.3 398.1,75.6 401.1,74.8 404.2,74.0 407.2,73.3 410.3,72.5 413.3,71.7 416.3,71.0" stroke="#2A5C43" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="75.5" cy="161.8" r="4" fill="#0A2540" opacity="0.72"/><circle cx="101.4" cy="159.8" r="4" fill="#0A2540" opacity="0.72"/><circle cx="124.8" cy="140.7" r="4" fill="#0A2540" opacity="0.72"/><circle cx="143.9" cy="151.1" r="4" fill="#0A2540" opacity="0.72"/><circle cx="167.0" cy="133.1" r="4" fill="#0A2540" opacity="0.72"/><circle cx="187.5" cy="132.4" r="4" fill="#0A2540" opacity="0.72"/><circle cx="208.6" cy="135.1" r="4" fill="#0A2540" opacity="0.72"/><circle cx="229.8" cy="117.9" r="4" fill="#0A2540" opacity="0.72"/><circle cx="255.2" cy="123.9" r="4" fill="#0A2540" opacity="0.72"/><circle cx="277.9" cy="107.7" r="4" fill="#0A2540" opacity="0.72"/><circle cx="300.5" cy="111.6" r="4" fill="#0A2540" opacity="0.72"/><circle cx="322.5" cy="105.5" r="4" fill="#0A2540" opacity="0.72"/><circle cx="347.8" cy="90.3" r="4" fill="#0A2540" opacity="0.72"/><circle cx="372.8" cy="73.4" r="4" fill="#0A2540" opacity="0.72"/><circle cx="394.7" cy="86.3" r="4" fill="#0A2540" opacity="0.72"/><circle cx="412.5" cy="79.2" r="4" fill="#0A2540" opacity="0.72"/><text x="70" y="46" font-size="13" fill="#2A5C43" text-anchor="start" font-weight="700" class="titulo">log S = log c + z · log A</text><text x="261.87640052032225" y="88.02004780143771" font-size="13" fill="#2A5C43" text-anchor="middle" font-weight="700">z ≈ 0,30</text><text x="238.0" y="228" font-size="12.5" fill="#0A2540" text-anchor="middle" font-weight="600">Área (km²) — escala log</text><text x="18" y="111.0" font-size="12.5" fill="#0A2540" text-anchor="middle" font-weight="600" transform="rotate(-90 18 111.0)">Riqueza (S) — log</text></svg>
+            <p style="font-size:.8rem;color:var(--texto-suave);margin-top:6px">
+              Riqueza escala com a área: <b>S = c·A<sup>z</sup></b> · esquema ilustrativo em log–log.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= SLIDE 5 · EXPERIMENTO ========================== -->
+    <section>
+      <div class="kicker">Bloco 3 <span class="tempo">· 12:00–18:00 · Evidências empíricas de campo</span></div>
+      <h2>Defaunação por fumigação nas ilhas de manguezal</h2>
+
+      <div class="grid-2" style="margin-top:10px">
+        <figure class="photo">
+          <img src="assets/mangrove_aerial.jpg" alt="Ilhas de manguezal na Flórida">
+          <span class="rotulo">Baía da Flórida</span>
+          <figcaption>Ilhotes de <i>Rhizophora mangle</i> — o cenário do experimento histórico.
+            Foto: Flip Schulke / NARA · domínio público</figcaption>
+        </figure>
+
+        <div>
+          <ul class="bullets">
+            <li><strong>Desenho experimental:</strong> remoção completa da fauna de artrópodes
+              terrestres por <span class="termo">fumigação controlada</span> em 6 ilhas — a
+              recolonização é observada <b>a partir do zero</b>.</li>
+            <li class="e"><strong>Rigor:</strong> sem inferências indiretas: mesma ilha,
+              antes e depois, com monitoramento direto da chegada de espécies.</li>
+            <li class="m"><strong>Base do teste:</strong> Simberloff &amp; Wilson (1969, 1970)
+              submeteram as previsões de <i>I</i> e <i>E</i> à natureza.</li>
+          </ul>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 214" class="grafico" role="img" aria-label="Esquema da tenda de plástico usada na fumigação das ilhas"><rect x="0" y="150" width="560" height="64" fill="#00A896" opacity="0.16"/><path d="M0,150 Q70,144 140,150 T280,150 T420,150 T560,150 L560,156 L0,156 Z" fill="#00A896" opacity="0.45"/><ellipse cx="280" cy="152" rx="210" ry="26" fill="#2A5C43" opacity="0.9"/><rect x="167" y="102" width="6" height="26" fill="#4A3B2A"/><circle cx="170" cy="96" r="15" fill="#2A5C43"/><rect x="229" y="96" width="6" height="32" fill="#4A3B2A"/><circle cx="232" cy="90" r="19" fill="#2A5C43"/><rect x="327" y="99" width="6" height="30" fill="#4A3B2A"/><circle cx="330" cy="93" r="17" fill="#2A5C43"/><rect x="389" y="103" width="6" height="25" fill="#4A3B2A"/><circle cx="392" cy="97" r="14" fill="#2A5C43"/><path d="M108,150 L176,52 L384,52 L452,150 Z" fill="#F8F9FA" opacity="0.72" stroke="#0A2540" stroke-width="2" stroke-dasharray="7 5"/><line x1="176" y1="52" x2="384" y2="52" stroke="#0A2540" stroke-width="2.4"/><line x1="300" y1="58" x2="356" y2="34" stroke="#5A6B7B" stroke-width="1.3"/><text x="362" y="32" font-size="12" fill="#0A2540" text-anchor="start" font-weight="700">tenda de plástico</text><line x1="196" y1="96" x2="150" y2="70" stroke="#5A6B7B" stroke-width="1.3"/><text x="144" y="66" font-size="12" fill="#E0A96D" text-anchor="end" font-weight="700">fumigação controlada</text><text x="20" y="196" font-size="12" fill="#0A2540" text-anchor="start" font-weight="600">6 ilhas de Rhizophora mangle · Baía da Flórida</text><text x="540" y="196" font-size="11" fill="#5A6B7B" text-anchor="end" font-weight="500">esquema do método · S &amp; W, 1969</text></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== SLIDE 6 · RECOLONIZAÇÃO ========================= -->
+    <section>
+      <div class="kicker">Bloco 3 <span class="tempo">· 12:00–18:00 · Recolonização e turnover</span></div>
+      <h2>Riqueza de volta, espécies trocadas</h2>
+
+      <div class="grid-2-60" style="margin-top:8px">
+        <div>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 470" class="grafico" role="img" aria-label="Curvas de recolonização das seis ilhas de manguezal"><line x1="84" y1="258.7" x2="650" y2="258.7" stroke="#0A2540" stroke-width="1" opacity="0.10"/><text x="75" y="262.6666666666667" font-size="12" fill="#5A6B7B" text-anchor="end" font-weight="400">5</text><line x1="84" y1="151.3" x2="650" y2="151.3" stroke="#0A2540" stroke-width="1" opacity="0.10"/><text x="75" y="155.33333333333334" font-size="12" fill="#5A6B7B" text-anchor="end" font-weight="400">10</text><line x1="84" y1="44.0" x2="650" y2="44.0" stroke="#0A2540" stroke-width="1" opacity="0.10"/><text x="75" y="48.0" font-size="12" fill="#5A6B7B" text-anchor="end" font-weight="400">15</text><text x="75" y="370" font-size="12" fill="#5A6B7B" text-anchor="end" font-weight="400">0</text><line x1="84" y1="44" x2="84" y2="366" stroke="#0A2540" stroke-width="1.6"/><line x1="84" y1="366" x2="650" y2="366" stroke="#0A2540" stroke-width="1.6"/><line x1="84.0" y1="366" x2="84.0" y2="372" stroke="#0A2540" stroke-width="1.4"/><text x="84.0" y="388" font-size="12" fill="#0A2540" text-anchor="middle" font-weight="600">0</text><line x1="277.8" y1="366" x2="277.8" y2="372" stroke="#0A2540" stroke-width="1.4"/><text x="277.83561643835617" y="388" font-size="12" fill="#0A2540" text-anchor="middle" font-weight="600">250</text><line x1="471.7" y1="366" x2="471.7" y2="372" stroke="#0A2540" stroke-width="1.4"/><text x="471.6712328767123" y="388" font-size="12" fill="#0A2540" text-anchor="middle" font-weight="600">500</text><line x1="650.0" y1="366" x2="650.0" y2="372" stroke="#0A2540" stroke-width="1.4"/><text x="650.0" y="388" font-size="12" fill="#0A2540" text-anchor="middle" font-weight="600">730</text><line x1="84" y1="117.0" x2="650" y2="117.0" stroke="#0A2540" stroke-width="1.6" stroke-dasharray="6 5" opacity="0.75"/><text x="90" y="107.98666666666668" font-size="12.5" fill="#0A2540" text-anchor="start" font-weight="600">riqueza pré-fumigação</text><line x1="277.8" y1="44" x2="277.8" y2="366" stroke="#E0A96D" stroke-width="1.8" stroke-dasharray="5 4"/><text x="285.83561643835617" y="58" font-size="12.5" fill="#0A2540" text-anchor="start" font-weight="700">≈ 250 dias</text><polyline points="84.0,366.0 88.7,333.4 93.3,304.7 98.0,279.6 102.6,257.5 107.3,238.2 111.9,221.2 116.6,206.5 121.2,193.7 125.9,182.7 130.5,173.3 135.2,165.6 139.8,159.0 144.5,153.5 149.1,148.7 153.8,144.7 158.4,141.2 163.1,138.1 167.7,135.4 172.4,132.9 177.0,130.7 181.7,128.5 186.3,126.5 191.0,124.5 195.6,122.6 200.3,120.7 205.0,118.9 209.6,117.2 214.3,115.5 218.9,114.1 223.6,112.8 228.2,111.6 232.9,110.7 237.5,110.0 242.2,109.6 246.8,109.4 251.5,109.3 256.1,109.5 260.8,109.9 265.4,110.4 270.1,111.0 274.7,111.6 279.4,112.3 284.0,112.9 288.7,113.5 293.3,113.9 298.0,114.2 302.6,114.4 307.3,114.3 312.0,114.1 316.6,113.8 321.3,113.2 325.9,112.6 330.6,111.9 335.2,111.1 339.9,110.3 344.5,109.5 349.2,108.8 353.8,108.1 358.5,107.7 363.1,107.3 367.8,107.2 372.4,107.2 377.1,107.4 381.7,107.8 386.4,108.3 391.0,109.0 395.7,109.7 400.3,110.5 405.0,111.3 409.6,112.0 414.3,112.7 418.9,113.3 423.6,113.7 428.3,113.9 432.9,114.0 437.6,113.9 442.2,113.6 446.9,113.1 451.5,112.5 456.2,111.9 460.8,111.1 465.5,110.3 470.1,109.5 474.8,108.8 479.4,108.2 484.1,107.7 488.7,107.3 493.4,107.1 498.0,107.1 502.7,107.3 507.3,107.7 512.0,108.2 516.6,108.8 521.3,109.5 525.9,110.3 530.6,111.1 535.2,111.9 539.9,112.6 544.6,113.1 549.2,113.6 553.9,113.9 558.5,114.0 563.2,113.9 567.8,113.7 572.5,113.2 577.1,112.7 581.8,112.0 586.4,111.3 591.1,110.5 595.7,109.7 600.4,109.0 605.0,108.3 609.7,107.8 614.3,107.4 619.0,107.2 623.6,107.1 628.3,107.3 632.9,107.6 637.6,108.1 642.2,108.7 646.9,109.4" stroke="#00A896" stroke-width="2.6" stroke-linecap="round" opacity="0.9" fill="none"/><polyline points="84.0,366.0 88.7,338.0 93.3,313.1 98.0,291.0 102.6,271.5 107.3,254.3 111.9,239.1 116.6,225.9 121.2,214.4 125.9,204.5 130.5,195.9 135.2,188.3 139.8,181.5 144.5,175.5 149.1,170.1 153.8,165.1 158.4,160.6 163.1,156.4 167.7,152.4 172.4,148.8 177.0,145.3 181.7,142.1 186.3,139.1 191.0,136.3 195.6,133.8 200.3,131.6 205.0,129.6 209.6,127.9 214.3,126.5 218.9,125.4 223.6,124.6 228.2,124.0 232.9,123.8 237.5,123.7 242.2,123.8 246.8,124.1 251.5,124.5 256.1,124.9 260.8,125.3 265.4,125.7 270.1,126.0 274.7,126.2 279.4,126.2 284.0,126.1 288.7,125.8 293.3,125.4 298.0,124.8 302.6,124.1 307.3,123.4 312.0,122.5 316.6,121.6 321.3,120.8 325.9,120.0 330.6,119.3 335.2,118.8 339.9,118.4 344.5,118.2 349.2,118.1 353.8,118.3 358.5,118.6 363.1,119.1 367.8,119.7 372.4,120.4 377.1,121.2 381.7,121.9 386.4,122.7 391.0,123.4 395.7,123.9 400.3,124.4 405.0,124.7 409.6,124.8 414.3,124.7 418.9,124.4 423.6,124.0 428.3,123.5 432.9,122.8 437.6,122.0 442.2,121.2 446.9,120.4 451.5,119.7 456.2,119.1 460.8,118.5 465.5,118.1 470.1,117.9 474.8,117.9 479.4,118.0 484.1,118.3 488.7,118.8 493.4,119.4 498.0,120.1 502.7,120.9 507.3,121.7 512.0,122.4 516.6,123.1 521.3,123.7 525.9,124.2 530.6,124.6 535.2,124.7 539.9,124.7 544.6,124.5 549.2,124.1 553.9,123.6 558.5,122.9 563.2,122.2 567.8,121.4 572.5,120.6 577.1,119.9 581.8,119.2 586.4,118.6 591.1,118.2 595.7,117.9 600.4,117.8 605.0,117.9 609.7,118.2 614.3,118.7 619.0,119.2 623.6,119.9 628.3,120.7 632.9,121.5 637.6,122.3 642.2,123.0 646.9,123.6" stroke="#00A896" stroke-width="2.6" stroke-linecap="round" opacity="0.9" fill="none"/><polyline points="84.0,366.0 88.7,339.2 93.3,315.2 98.0,293.8 102.6,274.7 107.3,257.7 111.9,242.7 116.6,229.3 121.2,217.4 125.9,206.8 130.5,197.2 135.2,188.1 139.8,179.8 144.5,172.2 149.1,165.1 153.8,158.6 158.4,152.6 163.1,147.0 167.7,141.9 172.4,137.3 177.0,133.1 181.7,129.3 186.3,126.0 191.0,123.2 195.6,120.7 200.3,118.7 205.0,117.0 209.6,115.7 214.3,114.8 218.9,114.1 223.6,113.6 228.2,113.3 232.9,113.1 237.5,113.0 242.2,113.0 246.8,112.9 251.5,112.7 256.1,112.4 260.8,112.0 265.4,111.5 270.1,110.8 274.7,110.0 279.4,109.2 284.0,108.2 288.7,107.2 293.3,106.2 298.0,105.2 302.6,104.2 307.3,103.4 312.0,102.7 316.6,102.2 321.3,101.8 325.9,101.7 330.6,101.7 335.2,101.9 339.9,102.3 344.5,102.9 349.2,103.5 353.8,104.2 358.5,104.9 363.1,105.7 367.8,106.3 372.4,106.9 377.1,107.4 381.7,107.7 386.4,107.8 391.0,107.7 395.7,107.5 400.3,107.1 405.0,106.5 409.6,105.9 414.3,105.1 418.9,104.3 423.6,103.5 428.3,102.8 432.9,102.1 437.6,101.5 442.2,101.1 446.9,100.8 451.5,100.7 456.2,100.8 460.8,101.1 465.5,101.5 470.1,102.1 474.8,102.8 479.4,103.5 484.1,104.3 488.7,105.1 493.4,105.8 498.0,106.5 502.7,107.0 507.3,107.3 512.0,107.5 516.6,107.5 521.3,107.4 525.9,107.0 530.6,106.5 535.2,105.9 539.9,105.2 544.6,104.4 549.2,103.6 553.9,102.9 558.5,102.2 563.2,101.6 567.8,101.1 572.5,100.8 577.1,100.7 581.8,100.7 586.4,101.0 591.1,101.4 595.7,101.9 600.4,102.6 605.0,103.3 609.7,104.1 614.3,104.9 619.0,105.6 623.6,106.3 628.3,106.9 632.9,107.3 637.6,107.5 642.2,107.5 646.9,107.4" stroke="#00A896" stroke-width="2.6" stroke-linecap="round" opacity="0.9" fill="none"/><polyline points="84.0,366.0 88.7,337.6 93.3,312.7 98.0,291.0 102.6,271.9 107.3,255.2 111.9,240.6 116.6,227.6 121.2,216.0 125.9,205.7 130.5,196.3 135.2,187.7 139.8,179.9 144.5,173.0 149.1,166.8 153.8,161.3 158.4,156.4 163.1,152.1 167.7,148.5 172.4,145.4 177.0,142.8 181.7,140.8 186.3,139.1 191.0,137.9 195.6,136.9 200.3,136.3 205.0,135.9 209.6,135.7 214.3,135.5 218.9,135.4 223.6,135.4 228.2,135.2 232.9,135.0 237.5,134.7 242.2,134.2 246.8,133.6 251.5,132.9 256.1,132.1 260.8,131.2 265.4,130.3 270.1,129.3 274.7,128.3 279.4,127.4 284.0,126.6 288.7,125.9 293.3,125.4 298.0,125.0 302.6,124.9 307.3,124.9 312.0,125.1 316.6,125.5 321.3,126.0 325.9,126.7 330.6,127.4 335.2,128.1 339.9,128.9 344.5,129.6 349.2,130.2 353.8,130.7 358.5,131.1 363.1,131.2 367.8,131.2 372.4,131.1 377.1,130.7 381.7,130.2 386.4,129.6 391.0,128.8 395.7,128.1 400.3,127.3 405.0,126.5 409.6,125.8 414.3,125.2 418.9,124.7 423.6,124.4 428.3,124.3 432.9,124.4 437.6,124.6 442.2,125.0 446.9,125.5 451.5,126.2 456.2,126.9 460.8,127.7 465.5,128.5 470.1,129.3 474.8,129.9 479.4,130.5 484.1,130.9 488.7,131.1 493.4,131.2 498.0,131.0 502.7,130.7 507.3,130.3 512.0,129.7 516.6,129.0 521.3,128.2 525.9,127.4 530.6,126.6 535.2,125.9 539.9,125.3 544.6,124.8 549.2,124.5 553.9,124.3 558.5,124.3 563.2,124.5 567.8,124.9 572.5,125.4 577.1,126.0 581.8,126.8 586.4,127.5 591.1,128.3 595.7,129.1 600.4,129.8 605.0,130.3 609.7,130.8 614.3,131.1 619.0,131.2 623.6,131.1 628.3,130.8 632.9,130.4 637.6,129.8 642.2,129.1 646.9,128.4" stroke="#00A896" stroke-width="2.6" stroke-linecap="round" opacity="0.9" fill="none"/><polyline points="84.0,366.0 88.7,343.2 93.3,322.5 98.0,303.7 102.6,286.5 107.3,270.8 111.9,256.4 116.6,243.0 121.2,230.7 125.9,219.4 130.5,208.9 135.2,199.4 139.8,190.8 144.5,183.1 149.1,176.3 153.8,170.2 158.4,164.9 163.1,160.2 167.7,156.2 172.4,152.7 177.0,149.7 181.7,147.1 186.3,144.9 191.0,142.9 195.6,141.1 200.3,139.5 205.0,138.0 209.6,136.5 214.3,135.0 218.9,133.4 223.6,131.9 228.2,130.3 232.9,128.6 237.5,126.9 242.2,125.3 246.8,123.6 251.5,122.1 256.1,120.6 260.8,119.2 265.4,118.1 270.1,117.1 274.7,116.3 279.4,115.7 284.0,115.4 288.7,115.3 293.3,115.3 298.0,115.6 302.6,116.0 307.3,116.5 312.0,117.0 316.6,117.6 321.3,118.2 325.9,118.7 330.6,119.1 335.2,119.3 339.9,119.4 344.5,119.4 349.2,119.2 353.8,118.8 358.5,118.2 363.1,117.5 367.8,116.8 372.4,115.9 377.1,115.1 381.7,114.3 386.4,113.5 391.0,112.8 395.7,112.3 400.3,111.9 405.0,111.7 409.6,111.7 414.3,111.9 418.9,112.2 423.6,112.7 428.3,113.3 432.9,114.1 437.6,114.8 442.2,115.6 446.9,116.3 451.5,117.0 456.2,117.6 460.8,118.0 465.5,118.3 470.1,118.4 474.8,118.3 479.4,118.0 484.1,117.6 488.7,117.0 493.4,116.3 498.0,115.5 502.7,114.8 507.3,114.0 512.0,113.2 516.6,112.6 521.3,112.1 525.9,111.7 530.6,111.5 535.2,111.4 539.9,111.6 544.6,111.9 549.2,112.4 553.9,113.0 558.5,113.7 563.2,114.5 567.8,115.3 572.5,116.0 577.1,116.8 581.8,117.4 586.4,117.8 591.1,118.1 595.7,118.3 600.4,118.2 605.0,118.0 609.7,117.6 614.3,117.1 619.0,116.4 623.6,115.7 628.3,114.9 632.9,114.1 637.6,113.4 642.2,112.7 646.9,112.1" stroke="#00A896" stroke-width="2.6" stroke-linecap="round" opacity="0.9" fill="none"/><polyline points="84.0,366.0 88.7,356.2 93.3,346.7 98.0,337.5 102.6,328.6 107.3,320.2 111.9,312.1 116.6,304.4 121.2,297.2 125.9,290.3 130.5,283.9 135.2,277.9 139.8,272.2 144.5,266.7 149.1,261.3 153.8,256.2 158.4,251.2 163.1,246.3 167.7,241.4 172.4,236.7 177.0,232.0 181.7,227.4 186.3,222.9 191.0,218.5 195.6,214.2 200.3,210.0 205.0,205.9 209.6,202.0 214.3,198.3 218.9,194.8 223.6,191.5 228.2,188.5 232.9,185.6 237.5,183.0 242.2,180.6 246.8,178.4 251.5,176.4 256.1,174.5 260.8,172.8 265.4,171.2 270.1,169.6 274.7,168.1 279.4,166.6 284.0,165.1 288.7,163.6 293.3,162.1 298.0,160.5 302.6,158.8 307.3,157.1 312.0,155.4 316.6,153.6 321.3,151.9 325.9,150.1 330.6,148.4 335.2,146.8 339.9,145.2 344.5,143.8 349.2,142.5 353.8,141.3 358.5,140.3 363.1,139.4 367.8,138.7 372.4,138.1 377.1,137.7 381.7,137.3 386.4,137.0 391.0,136.8 395.7,136.6 400.3,136.4 405.0,136.2 409.6,135.9 414.3,135.5 418.9,135.1 423.6,134.6 428.3,134.0 432.9,133.3 437.6,132.5 442.2,131.7 446.9,130.8 451.5,129.9 456.2,129.0 460.8,128.1 465.5,127.3 470.1,126.5 474.8,125.9 479.4,125.3 484.1,124.9 488.7,124.6 493.4,124.5 498.0,124.4 502.7,124.5 507.3,124.6 512.0,124.8 516.6,125.1 521.3,125.3 525.9,125.6 530.6,125.8 535.2,125.9 539.9,126.0 544.6,125.9 549.2,125.8 553.9,125.6 558.5,125.2 563.2,124.8 567.8,124.3 572.5,123.7 577.1,123.1 581.8,122.4 586.4,121.8 591.1,121.2 595.7,120.7 600.4,120.3 605.0,119.9 609.7,119.7 614.3,119.6 619.0,119.6 623.6,119.7 628.3,119.9 632.9,120.2 637.6,120.6 642.2,121.0 646.9,121.4" stroke="#E0A96D" stroke-width="3.4" stroke-linecap="round" fill="none"/><text x="629.841095890411" y="163.13333333333333" font-size="12.5" fill="#E0A96D" text-anchor="end" font-weight="700">ilha mais distante</text><text x="367.0" y="410" font-size="14" fill="#0A2540" text-anchor="middle" font-weight="600">Dias após a defaunação</text><text x="22" y="205.0" font-size="14" fill="#0A2540" text-anchor="middle" font-weight="600" transform="rotate(-90 22 205.0)">Número de espécies de artrópodes</text><circle cx="90" cy="430" r="5.5" fill="#00A896"/><text x="104" y="434" font-size="13" fill="#0A2540" text-anchor="start" font-weight="500">5 ilhas — riqueza recuperada em ≈ 250 dias</text><circle cx="90" cy="452" r="5.5" fill="#E0A96D"/><text x="104" y="456" font-size="13" fill="#0A2540" text-anchor="start" font-weight="500">ilha mais distante — recolonização mais lenta</text></svg>
+          <div class="rodape-grafico">Monitoramento de 250 a 730 dias · ilhas ST2, E1, E2, E3, E7 e E9 ·
+            Simberloff &amp; Wilson, 1969, 1970</div>
+        </div>
+        <div>
+          <ul class="bullets">
+            <li><strong>≈ 250 dias:</strong> cinco das seis ilhas retornam a um número de espécies
+              muito próximo do <span class="termo">pré-fumigação</span>.</li>
+            <li class="e"><strong>Ilha mais distante:</strong> recolonia mais devagar — confirmação
+              direta de que o isolamento reduz a taxa de imigração <i>I</i>.</li>
+            <li class="m"><strong>Nem tudo é número:</strong> a riqueza se estabiliza, mas as
+              espécies continuam se trocando (<span class="termo">turnover</span>, 1970) e a
+              abundância total leva mais tempo para retornar.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 7 · MATRIZ E FUSÃO-FISSÃO =================== -->
+    <section>
+      <div class="kicker">Bloco 4 <span class="tempo">· 18:00–24:00 · Matriz permeável e avanços contemporâneos</span></div>
+      <h2>Ilhas de habitat, matriz e conectividade histórica</h2>
+
+      <div class="grid-2" style="margin-top:6px">
+        <div>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 236" class="grafico" role="img" aria-label="Esquema de permeabilidade da matriz entre dois fragmentos"><rect x="18" y="54" width="90" height="104" rx="9" fill="#2A5C43"/><text x="63" y="32" font-size="11.5" fill="#2A5C43" text-anchor="middle" font-weight="700" letter-spacing="0.06em">FRAGMENTO A</text><text x="63" y="47" font-size="11" fill="#5A6B7B" text-anchor="middle" font-weight="400">área-fonte</text><rect x="452" y="54" width="90" height="104" rx="9" fill="#2A5C43"/><text x="497" y="32" font-size="11.5" fill="#2A5C43" text-anchor="middle" font-weight="700" letter-spacing="0.06em">FRAGMENTO B</text><text x="497" y="47" font-size="11" fill="#5A6B7B" text-anchor="middle" font-weight="400">população isolada</text><rect x="108" y="54" width="116" height="104" fill="#2A5C43" opacity="0.3"/><text x="166.0" y="178" font-size="11.5" fill="#0A2540" text-anchor="middle" font-weight="600">mata ciliar</text><rect x="224" y="54" width="116" height="104" fill="#E0A96D" opacity="0.4"/><text x="282.0" y="178" font-size="11.5" fill="#0A2540" text-anchor="middle" font-weight="600">pastagem</text><rect x="340" y="54" width="112" height="104" fill="#0A2540" opacity="0.22"/><text x="396.0" y="178" font-size="11.5" fill="#0A2540" text-anchor="middle" font-weight="600">estrada / cidade</text><line x1="224" y1="54" x2="224" y2="158" stroke="#F8F9FA" stroke-width="2"/><line x1="340" y1="54" x2="340" y2="158" stroke="#F8F9FA" stroke-width="2"/><line x1="110" y1="76" x2="444" y2="76" stroke="#00A896" stroke-width="6.5" stroke-linecap="round" opacity="0.95"/><polygon points="444,71 454,76 444,81" fill="#00A896"/><text x="278" y="69" font-size="11" fill="#00A896" text-anchor="middle" font-weight="700" stroke="#F8F9FA" stroke-width="3.2" paint-order="stroke">bom dispersor</text><line x1="110" y1="104" x2="444" y2="104" stroke="#E0A96D" stroke-width="4.0" stroke-linecap="round" opacity="0.95"/><polygon points="444,99 454,104 444,109" fill="#E0A96D"/><text x="278" y="97" font-size="11" fill="#E0A96D" text-anchor="middle" font-weight="700" stroke="#F8F9FA" stroke-width="3.2" paint-order="stroke">dispersor intermediário</text><line x1="110" y1="132" x2="444" y2="132" stroke="#0A2540" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round" opacity="0.95"/><polygon points="444,127 454,132 444,137" fill="#0A2540"/><text x="278" y="125" font-size="11" fill="#0A2540" text-anchor="middle" font-weight="700" stroke="#F8F9FA" stroke-width="3.2" paint-order="stroke">mau dispersor</text><text x="18" y="200" font-size="12" fill="#0A2540" text-anchor="start" font-weight="500">A mesma matriz oferece resistências diferentes para cada organismo —</text><text x="18" y="218" font-size="12" fill="#0A2540" text-anchor="start" font-weight="500">a conectividade efetiva depende dos traços de dispersão.</text><text x="542" y="200" font-size="11" fill="#5A6B7B" text-anchor="end" font-weight="600">Matthews, 2021</text></svg>
+          <div class="evidencia" style="margin-top:12px">
+            <img src="assets/gastropode.jpg" alt="Gastrópode marinho de ilha oceânica">
+            <div>
+              <h3>Gastrópodes do Atlântico Sudoeste</h3>
+              <p>Fernando de Noronha se ajusta ao equilíbrio clássico; Trindade e Atol das Rocas
+                desviam por idade geológica e cadeias de montes submarinos <i>(Barroso et al., 2016)</i>.</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 348" class="grafico" role="img" aria-label="Diagrama de fusão e fissão de ilhas rasas durante ciclos glaciais"><rect x="34" y="140" width="492" height="12" fill="#00A896" opacity="0.16"/><polygon points="34,152 34,132 96,132 140,44 248,132 312,126 312,132 318,126 420,56 526,132 526,152" fill="#2A5C43" opacity="0.92"/><line x1="34" y1="140" x2="526" y2="140" stroke="#00A896" stroke-width="2.4"/><text x="38" y="26" font-size="12.5" fill="#0A2540" text-anchor="start" font-weight="700" class="titulo" letter-spacing="0.08em">PLEISTOCENO — nível do mar baixo</text><text x="38" y="44" font-size="12" fill="#5A6B7B" text-anchor="start" font-weight="400">plataforma rasa exposta · ilhas vizinhas conectadas</text><text x="526" y="26" font-size="12" fill="#2A5C43" text-anchor="end" font-weight="700">ponte terrestre temporária</text><line x1="272" y1="112" x2="276" y2="128" stroke="#2A5C43" stroke-width="1.6"/><rect x="34" y="276" width="492" height="40" fill="#00A896" opacity="0.16"/><polygon points="34,316 34,296 96,296 140,208 248,296 312,290 312,296 318,290 420,220 526,296 526,316" fill="#2A5C43" opacity="0.92"/><line x1="34" y1="276" x2="526" y2="276" stroke="#00A896" stroke-width="2.4"/><text x="38" y="190" font-size="12.5" fill="#0A2540" text-anchor="start" font-weight="700" class="titulo" letter-spacing="0.08em">HOLOCENO — nível do mar alto</text><text x="38" y="208" font-size="12" fill="#5A6B7B" text-anchor="start" font-weight="400">prateleira submersa · isolamento funcional restaurado</text><text x="526" y="190" font-size="12" fill="#E0A96D" text-anchor="end" font-weight="700">ilhas isoladas</text><line x1="272" y1="262" x2="276" y2="282" stroke="#E0A96D" stroke-width="1.6"/><line x1="536" y1="272" x2="536" y2="146" stroke="#00A896" stroke-width="2"/><polygon points="536.0,144.0 539.3,151.3 532.7,151.3" fill="#00A896"/><text x="516" y="214" font-size="11" fill="#00A896" text-anchor="end" font-weight="600" transform="rotate(-90 516 214)">elevação do mar</text><text x="34" y="338" font-size="12" fill="#0A2540" text-anchor="start" font-weight="500">A distância atual entre ilhas não reflete a conectividade histórica.</text></svg>
+          <div class="rodape-grafico">Ilhas de fusão-fissão sob ciclos glaciais · Ávila et al., 2025</div>
+          <ul class="bullets" style="margin-top:12px">
+            <li class="m"><strong>Distância atual ≠ conectividade histórica:</strong> no Pleistoceno,
+              plataformas rasas uniam ilhas vizinhas; no Holoceno, a subida do mar as isolou.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================== SLIDE 8 · FUNCIONAL + ANTROPOCENO ================== -->
+    <section>
+      <div class="kicker">Bloco 4 <span class="tempo">· 18:00–24:00 · Biogeografia funcional e Antropoceno</span></div>
+      <h2>Do número de espécies aos traços — e à imigração artificial</h2>
+
+      <div class="grid-2" style="margin-top:10px">
+        <div class="card mata">
+          <h3>Biogeografia funcional</h3>
+          <p style="margin-bottom:10px">O foco deixa de ser só a riqueza taxonômica e passa a ser
+            <b>como</b> as espécies dispersam, vivem e resistem <i>(Schrader, 2021, 2026)</i>.</p>
+          <div class="chips">
+            <span class="chip">capacidade de dispersão</span>
+            <span class="chip">massa corporal</span>
+            <span class="chip">tipo de semente</span>
+            <span class="chip">tolerância fisiológica</span>
+          </div>
+          <p style="margin-top:12px;font-size:.9rem;color:var(--texto-suave)">
+            Vulnerabilidade não é uniforme: cada traço responde de um jeito à área e ao isolamento.</p>
+        </div>
+
+        <div class="card coral">
+          <h3>Antropoceno: imigração fora de controle</h3>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 232" class="grafico" role="img" aria-label="Curva de imigração natural e antropogênica ao longo do tempo"><line x1="62" y1="34" x2="62" y2="168" stroke="#0A2540" stroke-width="1.5"/><line x1="62" y1="168" x2="436" y2="168" stroke="#0A2540" stroke-width="1.5"/><polyline points="62.0,142.0 202.0,144.0 312.0,141.0 406.0,143.0 436.0,142.0" stroke="#00A896" stroke-width="3" stroke-linecap="round" fill="none"/><text x="74" y="132" font-size="12.5" fill="#00A896" text-anchor="start" font-weight="700">I natural</text><line x1="316.3" y1="34" x2="316.3" y2="168" stroke="#5A6B7B" stroke-width="1.2" stroke-dasharray="4 4"/><text x="322.32000000000005" y="46" font-size="11.5" fill="#5A6B7B" text-anchor="start" font-weight="600">1950</text><polyline points="62.0,144.0 296.3,146.0 302.1,146.0 308.0,145.8 313.8,145.3 319.6,144.7 325.4,143.8 331.2,142.6 337.1,141.0 342.9,139.1 348.7,136.9 354.5,134.3 360.3,131.2 366.2,127.8 372.0,124.0 377.8,119.7 383.6,114.9 389.4,109.7 395.3,104.0 401.1,97.9 406.9,91.2 412.7,84.0 418.5,76.3 424.4,68.1 430.2,59.3 436.0,50.0" stroke="#E0A96D" stroke-width="3.4" stroke-linecap="round" fill="none"/><text x="304.32000000000005" y="60" font-size="12.5" fill="#E0A96D" text-anchor="end" font-weight="700">I com espécies exóticas</text><text x="304.32000000000005" y="77" font-size="11.5" fill="#5A6B7B" text-anchor="end" font-weight="500">(tráfico e comércio global)</text><text x="249.0" y="188" font-size="12" fill="#0A2540" text-anchor="middle" font-weight="600">tempo</text><text x="20" y="101.0" font-size="12" fill="#0A2540" text-anchor="middle" font-weight="600" transform="rotate(-90 20 101.0)">taxa de imigração aparente</text><text x="62" y="214" font-size="12" fill="#0A2540" text-anchor="start" font-weight="600">riqueza local ↑  ·  homogeneização biótica</text><text x="456" y="214" font-size="10.5" fill="#5A6B7B" text-anchor="end" font-weight="500">Gleditsch et al., 2022</text></svg>
+          <p style="margin-top:8px;font-size:.92rem">Tráfico e comércio alteram artificialmente
+            <b>I</b>: riqueza local pode subir enquanto a biota nativa degrada —
+            <i>homogeneização biótica</i> <i>(Gleditsch et al., 2022)</i>.</p>
+          <div class="evidencia" style="margin-top:10px">
+            <img src="assets/sapo_touro.jpg" alt="Sapo-touro, espécie exótica">
+            <div>
+              <p><b>Sapo-touro (<i>Rhinella marina</i>):</b> exemplo clássico de espécie exótica
+                introduzida em ilhas — infla a riqueza contada e reorganiza as teias.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== SLIDE 9 · SEIS PILARES ======================== -->
+    <section>
+      <div class="kicker">Bloco 5 <span class="tempo">· 24:00–30:00 · Síntese estratégica para conservação</span></div>
+      <h2>Seis pilares da conservação insular contemporânea</h2>
+
+      <div class="pilares" style="margin-top:16px">
+        <div class="pilar">
+          <span class="num">1</span>
+          <h4>Área e heterogeneidade</h4>
+          <p>Preservar a variabilidade de microhabitats para maximizar a capacidade de suporte.</p>
+        </div>
+        <div class="pilar">
+          <span class="num">2</span>
+          <h4>Conectividade funcional</h4>
+          <p>Manejar a qualidade da matriz para reduzir a resistência ao deslocamento das espécies nativas.</p>
+        </div>
+        <div class="pilar">
+          <span class="num">3</span>
+          <h4>Traços funcionais</h4>
+          <p>479 populações de morcegos caribenhos: sobrevivência ao desmatamento interage com massa
+            corporal e elevação — respostas à área não são lineares <i>(Rayfield et al., 2026)</i>.</p>
+          <img class="mini" src="assets/morcego.jpg" alt="Morcego-do-novo-mundo">
+        </div>
+        <div class="pilar">
+          <span class="num">4</span>
+          <h4>Histórico de perturbação</h4>
+          <p>Idade da fragmentação e legados de uso do solo moldam o que restou — e o que restará.</p>
+        </div>
+        <div class="pilar">
+          <span class="num">5</span>
+          <h4>Débito de extinção</h4>
+          <p>Fragmentos com espécies “funcionalmente mortas”: populações já abaixo do limiar de
+            viabilidade por perda de área passada.</p>
+        </div>
+        <div class="pilar">
+          <span class="num">6</span>
+          <h4>Monitoramento distinto</h4>
+          <p>Separar rigorosamente nativas, endêmicas e exóticas introduzidas nas contagens de riqueza.</p>
+        </div>
+      </div>
+
+      <div class="notas-rodape">Efeito de resgate (Brown &amp; Kodric-Brown, 1977): a imigração repõe
+        indivíduos — mas corredores também podem levar patógenos, invasoras e fogo.</div>
+    </section>
+
+    <!-- ======================= SLIDE 10 · CONCLUSÃO =========================== -->
+    <section class="dark">
+      <div class="kicker" style="color:var(--turquesa)">Encerramento</div>
+      <div class="encerramento" style="margin-top:14px">
+        <div class="sintese">
+          <p class="frase">A Teoria do Equilíbrio de MacArthur e Wilson segue como uma das
+            estruturas conceituais <em>mais poderosas da ecologia</em>.</p>
+          <p style="font-size:.98rem;line-height:1.55;color:#C7D4E1">
+            Enriquecida pelos testes empíricos de Simberloff, pela resistência da matriz, pelas
+            oscilações glaciais e pelas abordagens funcionais e evolutivas modernas, ela fornece a
+            base para planejar <b style="color:#F8F9FA">paisagens sustentáveis no Antropoceno</b>.</p>
+          <p class="rodape-escuro" style="margin-top:18px">Obrigado pela atenção — à disposição para perguntas.</p>
+        </div>
+
+        <div>
+          <div class="olho" style="font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--turquesa);font-weight:600;margin-bottom:10px">Referências essenciais</div>
+          <ul class="refs">
+            <li>MacArthur, R. H., &amp; Wilson, E. O. (1963). <i>Evolution</i>, 17(4), 373–387.</li>
+            <li>MacArthur, R. H., &amp; Wilson, E. O. (1967). <i>The Theory of Island Biogeography</i>. Princeton.</li>
+            <li>Simberloff, D. S., &amp; Wilson, E. O. (1969). <i>Ecology</i>, 50(2), 278–296.</li>
+            <li>Simberloff, D. S., &amp; Wilson, E. O. (1970). <i>Ecology</i>, 51(5), 934–937.</li>
+            <li>Simberloff, D. S. (1976). <i>Ecology</i>, 57(4), 629–648.</li>
+            <li>Brown, J. H., &amp; Kodric-Brown, A. (1977). <i>Ecology</i>, 58(2), 445–449.</li>
+            <li>Brown, M., &amp; Dinsmore, J. J. (1988). <i>J. Wildl. Manage.</i>, 52(3), 443–447.</li>
+            <li>Whittaker, R. J., Triantis, K. A., &amp; Ladle, R. J. (2008). <i>J. Biogeogr.</i>, 35, 977–994.</li>
+            <li>Hubbell, S. P. (2001). <i>The Unified Neutral Theory of Biodiversity and
+              Biogeography</i>. Princeton University Press.</li>
+            <li>Barroso, C. X. et al. (2016). <i>J. Mar. Biol.</i></li>
+            <li>Matthews, T. J. (2021). <i>Q. Rev. Biol.</i>, 96(2), 73–104.</li>
+            <li>Schrader, J. (2021). <i>Biological Reviews</i>, 96(6), 2851–2870.</li>
+            <li>Gleditsch, J. M. et al. (2022). <i>Global Ecol. Biogeogr.</i></li>
+            <li>Ávila, S. P. et al. (2025). <i>Frontiers of Biogeography</i>, 18, e141200.</li>
+            <li>Rayfield, K. M. et al. (2026). <i>Evolutionary Journal of the Linnean Society</i>, 5(1).</li>
+            <li>Schrader, J. (2026). <i>New Phytologist</i>, 249(2), 751–757.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<script src="vendor/reveal.js"></script>
+<script>
+  Reveal.initialize({
+    width: 1280,
+    height: 720,
+    margin: 0.035,
+    minScale: 0.2,
+    maxScale: 1.6,
+    hash: true,
+    controls: true,
+    controlsTutorial: false,
+    progress: true,
+    slideNumber: 'c/t',
+    transition: 'fade',
+    transitionSpeed: 'fast',
+    backgroundTransition: 'fade',
+    center: false
+  });
+</script>
+</body>
+</html>

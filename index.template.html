@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Ecologia de Comunidades, Biogeografia de Ilhas e Conservação — UFES</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="vendor/reset.css">
+<link rel="stylesheet" href="vendor/reveal.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+
+<div class="reveal">
+  <div class="slides">
+
+    <!-- ============================ SLIDE 1 · CAPA ============================ -->
+    <section class="dark">
+      <div class="capa">
+        <div>
+          <div class="olho">Seminário · Ecologia 2</div>
+          <h1>Ecologia de Comunidades,<br>Biogeografia de Ilhas<br>e Conservação</h1>
+          <div class="regua"></div>
+          <ul class="nomes">
+            <li>Kaylân dos Santos Oliveira</li>
+            <li>Uriel Favalessa dos Santos</li>
+            <li>Weriques Silva Pereira</li>
+            <li>Wihara Garcia Pereira</li>
+            <li>Willian dos Santos Machado</li>
+          </ul>
+          <p class="turma"><b>Licenciatura em Ciências Biológicas</b> · Ecologia 2 · UFES<br>
+             Professor: <b>Diego Hoffmann</b></p>
+        </div>
+        <figure class="foto">
+          <img src="assets/atol_pacifico.jpg" alt="Atóil oceânico visto do espaço">
+          <figcaption>Atóil de Fakahina, arquipélago de Tuamotu (Pacífico) — o isolamento
+            oceânico em escala real. Foto: NASA / tripulação da ISS · domínio público</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ======================= SLIDE 2 · PROBLEMATIZAÇÃO ====================== -->
+    <section>
+      <div class="kicker">Bloco 1 <span class="tempo">· 00:00–05:00 · Problematização e ecologia de comunidades</span></div>
+      <h2>O que faz uma ilha ser uma ilha?</h2>
+
+      <div class="pergunta">“Por que a riqueza de espécies varia de forma tão drástica entre diferentes locais do planeta?”</div>
+
+      <div class="grid-2" style="margin-top:20px">
+        <div class="card foto-card">
+          <div class="photo">
+            <img src="assets/atol_pacifico.jpg" alt="Atóil oceânico">
+            <span class="rotulo">Ilha oceânica</span>
+          </div>
+          <div class="corpo">
+            <p><b>Barreira aquática rígida.</b> O oceano isola de forma intensa a maioria dos
+            organismos terrestres: a chegada depende quase só de dispersão ativa.</p>
+          </div>
+        </div>
+
+        <div class="card foto-card">
+          <div class="photo matriz">
+            <img src="assets/fragmento_matriz.jpg" alt="Fragmentos florestais em matriz agrícola">
+            <span class="rotulo">Ilha de habitat</span>
+          </div>
+          <div class="corpo">
+            <p><b>Matriz permeável.</b> Lago, montanha, caverna ou fragmento florestal em meio a
+            pastagem e cidade também funcionam como ilhas — com barreiras de graus variados.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="notas-rodape">
+        Ilha = descontinuidade do habitat adequado · processos demográficos e estocásticos
+        <span class="credito-foto">Fotos: NASA · domínio público</span>
+      </div>
+    </section>
+
+    <!-- ========================= SLIDE 3 · ANALOGIA =========================== -->
+    <section>
+      <div class="kicker">Bloco 2 <span class="tempo">· 05:00–12:00 · Da intuição ao modelo teórico</span></div>
+      <h2>Da festa à equação: a intuição por trás do modelo</h2>
+      <p class="lead">Antes das curvas, uma analogia cotidiana — e a lógica de forças opostas
+        que MacArthur e Wilson formalizaram em 1963 e 1967.</p>
+
+      <div class="analogia">
+        <div class="par">
+          <div class="origem">Distância da casa</div>
+          <div class="destino">Isolamento da ilha <span class="seta">→</span> <span class="simb">I</span></div>
+          <div class="sub">Casa longe = poucas chegadas de convidados novos por hora.</div>
+        </div>
+        <div class="par">
+          <div class="origem">Tamanho da casa</div>
+          <div class="destino">Área da ilha <span class="seta">→</span> <span class="simb">E</span></div>
+          <div class="sub">Espaço apertado = desconforto maior e saídas mais rápidas.</div>
+        </div>
+        <div class="par">
+          <div class="origem">Lotação constante</div>
+          <div class="destino">Riqueza de equilíbrio <span class="seta">→</span> <span class="simb">S*</span></div>
+          <div class="sub">O total estabiliza quando a taxa de entrada iguala a de saída.</div>
+        </div>
+        <div class="par">
+          <div class="origem">Troca de convidados</div>
+          <div class="destino">Renovação de espécies <span class="seta">→</span> <span class="simb">T*</span></div>
+          <div class="sub">O número fica, mas as pessoas dentro da casa mudam sempre.</div>
+        </div>
+      </div>
+
+      <div class="notas-rodape">
+        Chegada de convidados = <b>imigração (I)</b> · Saída = <b>extinção local (E)</b> — a festa
+        estabiliza quando as duas taxas se igualam, mesmo com pessoas sempre circulando.
+      </div>
+    </section>
+
+    <!-- ====================== SLIDE 4 · MODELO M & W ========================== -->
+    <section>
+      <div class="kicker">Bloco 2 <span class="tempo">· 05:00–12:00 · Modelo de equilíbrio dinâmico</span></div>
+      <h2>Modelo de equilíbrio dinâmico — MacArthur &amp; Wilson (1967)</h2>
+
+      <div class="grid-2-60" style="margin-top:8px">
+        <div>
+          <!--SVG:MW-->
+          <div class="rodape-grafico">Curvas esquemáticas do modelo clássico · MacArthur &amp; Wilson, 1967</div>
+        </div>
+
+        <div>
+          <ul class="bullets">
+            <li><strong>Imigração (I):</strong> cai com o isolamento. Ilhas próximas do
+              <span class="termo">pool</span> regional recebem mais propágulos — e cada chegada
+              tem menos chance de ser de espécie ainda ausente.</li>
+            <li class="e"><strong>Extinção (E):</strong> cresce com a pressão sobre a área.
+              Ilhas pequenas sustentam populações menores e flutuam mais — e se extinguem mais.</li>
+            <li class="m"><strong>Turnover (T*):</strong> no equilíbrio a riqueza fica constante,
+              mas a identidade das espécies muda continuamente.</li>
+          </ul>
+
+          <div class="card" style="margin-top:6px">
+            <h3>Relação espécie–área</h3>
+            <!--SVG:SAR-->
+            <p style="font-size:.8rem;color:var(--texto-suave);margin-top:6px">
+              Riqueza escala com a área: <b>S = c·A<sup>z</sup></b> · esquema ilustrativo em log–log.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= SLIDE 5 · EXPERIMENTO ========================== -->
+    <section>
+      <div class="kicker">Bloco 3 <span class="tempo">· 12:00–18:00 · Evidências empíricas de campo</span></div>
+      <h2>Defaunação por fumigação nas ilhas de manguezal</h2>
+
+      <div class="grid-2" style="margin-top:10px">
+        <figure class="photo">
+          <img src="assets/mangrove_aerial.jpg" alt="Ilhas de manguezal na Flórida">
+          <span class="rotulo">Baía da Flórida</span>
+          <figcaption>Ilhotes de <i>Rhizophora mangle</i> — o cenário do experimento histórico.
+            Foto: Flip Schulke / NARA · domínio público</figcaption>
+        </figure>
+
+        <div>
+          <ul class="bullets">
+            <li><strong>Desenho experimental:</strong> remoção completa da fauna de artrópodes
+              terrestres por <span class="termo">fumigação controlada</span> em 6 ilhas — a
+              recolonização é observada <b>a partir do zero</b>.</li>
+            <li class="e"><strong>Rigor:</strong> sem inferências indiretas: mesma ilha,
+              antes e depois, com monitoramento direto da chegada de espécies.</li>
+            <li class="m"><strong>Base do teste:</strong> Simberloff &amp; Wilson (1969, 1970)
+              submeteram as previsões de <i>I</i> e <i>E</i> à natureza.</li>
+          </ul>
+          <!--SVG:TENDA-->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== SLIDE 6 · RECOLONIZAÇÃO ========================= -->
+    <section>
+      <div class="kicker">Bloco 3 <span class="tempo">· 12:00–18:00 · Recolonização e turnover</span></div>
+      <h2>Riqueza de volta, espécies trocadas</h2>
+
+      <div class="grid-2-60" style="margin-top:8px">
+        <div>
+          <!--SVG:RECOL-->
+          <div class="rodape-grafico">Monitoramento de 250 a 730 dias · ilhas ST2, E1, E2, E3, E7 e E9 ·
+            Simberloff &amp; Wilson, 1969, 1970</div>
+        </div>
+        <div>
+          <ul class="bullets">
+            <li><strong>≈ 250 dias:</strong> cinco das seis ilhas retornam a um número de espécies
+              muito próximo do <span class="termo">pré-fumigação</span>.</li>
+            <li class="e"><strong>Ilha mais distante:</strong> recolonia mais devagar — confirmação
+              direta de que o isolamento reduz a taxa de imigração <i>I</i>.</li>
+            <li class="m"><strong>Nem tudo é número:</strong> a riqueza se estabiliza, mas as
+              espécies continuam se trocando (<span class="termo">turnover</span>, 1970) e a
+              abundância total leva mais tempo para retornar.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 7 · MATRIZ E FUSÃO-FISSÃO =================== -->
+    <section>
+      <div class="kicker">Bloco 4 <span class="tempo">· 18:00–24:00 · Matriz permeável e avanços contemporâneos</span></div>
+      <h2>Ilhas de habitat, matriz e conectividade histórica</h2>
+
+      <div class="grid-2" style="margin-top:6px">
+        <div>
+          <!--SVG:MATRIZ-->
+          <div class="evidencia" style="margin-top:12px">
+            <img src="assets/gastropode.jpg" alt="Gastrópode marinho de ilha oceânica">
+            <div>
+              <h3>Gastrópodes do Atlântico Sudoeste</h3>
+              <p>Fernando de Noronha se ajusta ao equilíbrio clássico; Trindade e Atol das Rocas
+                desviam por idade geológica e cadeias de montes submarinos <i>(Barroso et al., 2016)</i>.</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <!--SVG:FISSAO-->
+          <div class="rodape-grafico">Ilhas de fusão-fissão sob ciclos glaciais · Ávila et al., 2025</div>
+          <ul class="bullets" style="margin-top:12px">
+            <li class="m"><strong>Distância atual ≠ conectividade histórica:</strong> no Pleistoceno,
+              plataformas rasas uniam ilhas vizinhas; no Holoceno, a subida do mar as isolou.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================== SLIDE 8 · FUNCIONAL + ANTROPOCENO ================== -->
+    <section>
+      <div class="kicker">Bloco 4 <span class="tempo">· 18:00–24:00 · Biogeografia funcional e Antropoceno</span></div>
+      <h2>Do número de espécies aos traços — e à imigração artificial</h2>
+
+      <div class="grid-2" style="margin-top:10px">
+        <div class="card mata">
+          <h3>Biogeografia funcional</h3>
+          <p style="margin-bottom:10px">O foco deixa de ser só a riqueza taxonômica e passa a ser
+            <b>como</b> as espécies dispersam, vivem e resistem <i>(Schrader, 2021, 2026)</i>.</p>
+          <div class="chips">
+            <span class="chip">capacidade de dispersão</span>
+            <span class="chip">massa corporal</span>
+            <span class="chip">tipo de semente</span>
+            <span class="chip">tolerância fisiológica</span>
+          </div>
+          <p style="margin-top:12px;font-size:.9rem;color:var(--texto-suave)">
+            Vulnerabilidade não é uniforme: cada traço responde de um jeito à área e ao isolamento.</p>
+        </div>
+
+        <div class="card coral">
+          <h3>Antropoceno: imigração fora de controle</h3>
+          <!--SVG:ANTRO-->
+          <p style="margin-top:8px;font-size:.92rem">Tráfico e comércio alteram artificialmente
+            <b>I</b>: riqueza local pode subir enquanto a biota nativa degrada —
+            <i>homogeneização biótica</i> <i>(Gleditsch et al., 2022)</i>.</p>
+          <div class="evidencia" style="margin-top:10px">
+            <img src="assets/sapo_touro.jpg" alt="Sapo-touro, espécie exótica">
+            <div>
+              <p><b>Sapo-touro (<i>Rhinella marina</i>):</b> exemplo clássico de espécie exótica
+                introduzida em ilhas — infla a riqueza contada e reorganiza as teias.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== SLIDE 9 · SEIS PILARES ======================== -->
+    <section>
+      <div class="kicker">Bloco 5 <span class="tempo">· 24:00–30:00 · Síntese estratégica para conservação</span></div>
+      <h2>Seis pilares da conservação insular contemporânea</h2>
+
+      <div class="pilares" style="margin-top:16px">
+        <div class="pilar">
+          <span class="num">1</span>
+          <h4>Área e heterogeneidade</h4>
+          <p>Preservar a variabilidade de microhabitats para maximizar a capacidade de suporte.</p>
+        </div>
+        <div class="pilar">
+          <span class="num">2</span>
+          <h4>Conectividade funcional</h4>
+          <p>Manejar a qualidade da matriz para reduzir a resistência ao deslocamento das espécies nativas.</p>
+        </div>
+        <div class="pilar">
+          <span class="num">3</span>
+          <h4>Traços funcionais</h4>
+          <p>479 populações de morcegos caribenhos: sobrevivência ao desmatamento interage com massa
+            corporal e elevação — respostas à área não são lineares <i>(Rayfield et al., 2026)</i>.</p>
+          <img class="mini" src="assets/morcego.jpg" alt="Morcego-do-novo-mundo">
+        </div>
+        <div class="pilar">
+          <span class="num">4</span>
+          <h4>Histórico de perturbação</h4>
+          <p>Idade da fragmentação e legados de uso do solo moldam o que restou — e o que restará.</p>
+        </div>
+        <div class="pilar">
+          <span class="num">5</span>
+          <h4>Débito de extinção</h4>
+          <p>Fragmentos com espécies “funcionalmente mortas”: populações já abaixo do limiar de
+            viabilidade por perda de área passada.</p>
+        </div>
+        <div class="pilar">
+          <span class="num">6</span>
+          <h4>Monitoramento distinto</h4>
+          <p>Separar rigorosamente nativas, endêmicas e exóticas introduzidas nas contagens de riqueza.</p>
+        </div>
+      </div>
+
+      <div class="notas-rodape">Efeito de resgate (Brown &amp; Kodric-Brown, 1977): a imigração repõe
+        indivíduos — mas corredores também podem levar patógenos, invasoras e fogo.</div>
+    </section>
+
+    <!-- ======================= SLIDE 10 · CONCLUSÃO =========================== -->
+    <section class="dark">
+      <div class="kicker" style="color:var(--turquesa)">Encerramento</div>
+      <div class="encerramento" style="margin-top:14px">
+        <div class="sintese">
+          <p class="frase">A Teoria do Equilíbrio de MacArthur e Wilson segue como uma das
+            estruturas conceituais <em>mais poderosas da ecologia</em>.</p>
+          <p style="font-size:.98rem;line-height:1.55;color:#C7D4E1">
+            Enriquecida pelos testes empíricos de Simberloff, pela resistência da matriz, pelas
+            oscilações glaciais e pelas abordagens funcionais e evolutivas modernas, ela fornece a
+            base para planejar <b style="color:#F8F9FA">paisagens sustentáveis no Antropoceno</b>.</p>
+          <p class="rodape-escuro" style="margin-top:18px">Obrigado pela atenção — à disposição para perguntas.</p>
+        </div>
+
+        <div>
+          <div class="olho" style="font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--turquesa);font-weight:600;margin-bottom:10px">Referências essenciais</div>
+          <ul class="refs">
+            <li>MacArthur, R. H., &amp; Wilson, E. O. (1963). <i>Evolution</i>, 17(4), 373–387.</li>
+            <li>MacArthur, R. H., &amp; Wilson, E. O. (1967). <i>The Theory of Island Biogeography</i>. Princeton.</li>
+            <li>Simberloff, D. S., &amp; Wilson, E. O. (1969). <i>Ecology</i>, 50(2), 278–296.</li>
+            <li>Simberloff, D. S., &amp; Wilson, E. O. (1970). <i>Ecology</i>, 51(5), 934–937.</li>
+            <li>Simberloff, D. S. (1976). <i>Ecology</i>, 57(4), 629–648.</li>
+            <li>Brown, J. H., &amp; Kodric-Brown, A. (1977). <i>Ecology</i>, 58(2), 445–449.</li>
+            <li>Brown, M., &amp; Dinsmore, J. J. (1988). <i>J. Wildl. Manage.</i>, 52(3), 443–447.</li>
+            <li>Whittaker, R. J., Triantis, K. A., &amp; Ladle, R. J. (2008). <i>J. Biogeogr.</i>, 35, 977–994.</li>
+            <li>Hubbell, S. P. (2001). <i>The Unified Neutral Theory of Biodiversity and
+              Biogeography</i>. Princeton University Press.</li>
+            <li>Barroso, C. X. et al. (2016). <i>J. Mar. Biol.</i></li>
+            <li>Matthews, T. J. (2021). <i>Q. Rev. Biol.</i>, 96(2), 73–104.</li>
+            <li>Schrader, J. (2021). <i>Biological Reviews</i>, 96(6), 2851–2870.</li>
+            <li>Gleditsch, J. M. et al. (2022). <i>Global Ecol. Biogeogr.</i></li>
+            <li>Ávila, S. P. et al. (2025). <i>Frontiers of Biogeography</i>, 18, e141200.</li>
+            <li>Rayfield, K. M. et al. (2026). <i>Evolutionary Journal of the Linnean Society</i>, 5(1).</li>
+            <li>Schrader, J. (2026). <i>New Phytologist</i>, 249(2), 751–757.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<script src="vendor/reveal.js"></script>
+<script>
+  Reveal.initialize({
+    width: 1280,
+    height: 720,
+    margin: 0.035,
+    minScale: 0.2,
+    maxScale: 1.6,
+    hash: true,
+    controls: true,
+    controlsTutorial: false,
+    progress: true,
+    slideNumber: 'c/t',
+    transition: 'fade',
+    transitionSpeed: 'fast',
+    backgroundTransition: 'fade',
+    center: false
+  });
+</script>
+</body>
+</html>

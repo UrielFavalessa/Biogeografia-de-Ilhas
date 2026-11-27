@@ -1,0 +1,320 @@
+/* =========================================================
+   Guia de Design — "Ilhas Oceânicas & Dinâmica Insular"
+   Paleta e tipografia oficiais da apresentação
+   ========================================================= */
+:root {
+  --azul:      #0A2540;  /* títulos, texto base, capa/encerramento */
+  --turquesa:  #00A896;  /* curva de imigração (I), conectividade  */
+  --coral:     #E0A96D;  /* curva de extinção (E), S*, alertas     */
+  --mata:      #2A5C43;  /* fragmentos terrestres, flora/fauna     */
+  --papel:     #F8F9FA;  /* fundo principal dos slides             */
+  --linha:     #DFE4EA;  /* bordas sutis                          */
+  --texto-suave:#5A6B7B; /* legendas e notas de rodapé             */
+
+  --font-title: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+  --font-body:  'Inter', 'Roboto', 'Open Sans', Arial, sans-serif;
+}
+
+.reveal-viewport { background: var(--papel); }
+
+.reveal {
+  font-family: var(--font-body);
+  font-size: 17px;
+  font-weight: 400;
+  color: var(--azul);
+}
+
+.reveal .slides { text-align: left; }
+
+/* ---------- Cabeçalho padrão dos slides claros ---------- */
+.reveal h1, .reveal h2, .reveal h3 {
+  font-family: var(--font-title);
+  color: var(--azul);
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: -0.01em;
+}
+.reveal h2 { font-size: 2.05rem; line-height: 1.14; margin: 6px 0 4px; }
+
+.kicker {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--turquesa);
+  border-left: 4px solid var(--turquesa);
+  padding-left: 10px;
+  margin-bottom: 2px;
+}
+.kicker .tempo { color: var(--texto-suave); font-weight: 400; letter-spacing: 0.08em; }
+
+.lead {
+  font-size: 1.02rem;
+  color: var(--texto-suave);
+  margin: 6px 0 18px;
+  max-width: 60ch;
+}
+
+/* ---------- Grades de conteúdo ---------- */
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: stretch; }
+.grid-2-60 { display: grid; grid-template-columns: 1.35fr 1fr; gap: 30px; align-items: stretch; }
+.grid-2-40 { display: grid; grid-template-columns: 1fr 1.35fr; gap: 30px; align-items: stretch; }
+.full { display: flex; flex-direction: column; height: 100%; justify-content: center; }
+
+/* Preenche a altura da coluna: painéis de mesmo rodapé */
+.grid-2 > div,
+.grid-2-60 > div,
+.grid-2-40 > div { display: flex; flex-direction: column; justify-content: center; }
+.grid-2 > figure.photo { height: 100%; }
+
+/* ---------- Cartões ---------- */
+.card {
+  background: #FFFFFF;
+  border: 1px solid var(--linha);
+  border-radius: 14px;
+  padding: 16px 18px;
+  box-shadow: 0 1px 2px rgba(10, 37, 64, 0.05);
+}
+.card h3 {
+  font-size: 0.82rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin: 0 0 8px;
+  color: var(--turquesa);
+}
+.card.coral h3 { color: var(--coral); }
+.card.mata h3 { color: var(--mata); }
+.card p { margin: 0; font-size: 0.95rem; line-height: 1.45; }
+
+/* ---------- Listas (máx. 3 tópicos por slide) ---------- */
+.bullets { list-style: none; margin: 0; padding: 0; }
+.bullets li {
+  position: relative;
+  padding-left: 26px;
+  margin-bottom: 15px;
+  font-size: 1.02rem;
+  line-height: 1.42;
+}
+.bullets li::before {
+  content: "";
+  position: absolute; left: 0; top: 0.5em;
+  width: 11px; height: 11px; border-radius: 3px;
+  background: var(--turquesa);
+}
+.bullets li.e::before { background: var(--coral); }
+.bullets li.m::before { background: var(--mata); }
+.bullets strong { font-weight: 600; }
+.bullets .termo { font-style: italic; color: var(--mata); font-weight: 600; }
+
+/* ---------- Fotos ---------- */
+.photo {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--linha);
+  background: #fff;
+}
+.photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.photo figcaption {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  font-size: 0.68rem;
+  color: #F8F9FA;
+  background: linear-gradient(to top, rgba(10,37,64,0.88), rgba(10,37,64,0));
+  padding: 22px 12px 8px;
+  letter-spacing: 0.02em;
+}
+.photo .rotulo {
+  position: absolute; top: 12px; left: 12px;
+  font-family: var(--font-title);
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.14em;
+  text-transform: uppercase;
+  background: var(--turquesa); color: #fff;
+  padding: 5px 10px; border-radius: 6px;
+}
+.photo.matriz .rotulo { background: var(--mata); }
+
+/* ---------- Cartão com foto no topo (slide 2) ---------- */
+.foto-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.foto-card .photo { border: 0; border-radius: 0; height: 252px; flex: 0 0 auto; }
+.foto-card .corpo { padding: 14px 18px 17px; flex: 1 1 auto; }
+.foto-card .corpo p { font-size: 0.95rem; line-height: 1.48; }
+
+/* ---------- Evidência com miniatura (slides 7 e 8) ---------- */
+.evidencia {
+  display: flex; gap: 13px; align-items: center;
+  background: #fff; border: 1px solid var(--linha); border-radius: 12px;
+  padding: 11px 13px;
+}
+.evidencia img {
+  width: 104px; height: 78px; object-fit: cover;
+  border-radius: 8px; flex: 0 0 auto;
+}
+.evidencia h3 {
+  font-family: var(--font-body); font-size: 0.74rem; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--mata); margin: 0 0 4px;
+}
+.evidencia p { margin: 0; font-size: 0.83rem; line-height: 1.4; color: var(--texto-suave); }
+.evidencia p b { color: var(--azul); }
+
+/* ---------- Chips de traços funcionais (slide 8) ---------- */
+.chips { display: flex; flex-wrap: wrap; gap: 7px; }
+.chip {
+  font-size: 0.78rem; font-weight: 600;
+  background: rgba(42, 92, 67, 0.10); color: var(--mata);
+  border: 1px solid rgba(42, 92, 67, 0.28);
+  padding: 5px 11px; border-radius: 999px;
+}
+
+/* ---------- Gráficos ---------- */
+.grafico { width: 100%; height: auto; display: block; }
+svg text { font-family: var(--font-body); }
+svg text.titulo { font-family: var(--font-title); font-weight: 700; }
+
+.rodape-grafico {
+  font-size: 0.72rem;
+  color: var(--texto-suave);
+  margin-top: 7px;
+  letter-spacing: 0.02em;
+}
+
+/* ---------- Citação / pergunta-guia ---------- */
+.pergunta {
+  border-left: 5px solid var(--coral);
+  background: #FFFFFF;
+  border-radius: 0 12px 12px 0;
+  padding: 14px 20px;
+  font-family: var(--font-title);
+  font-weight: 600;
+  font-size: 1.16rem;
+  line-height: 1.34;
+  color: var(--azul);
+  box-shadow: 0 1px 2px rgba(10,37,64,0.05);
+}
+
+/* ---------- Analogia da festa ---------- */
+.analogia { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.par {
+  background: #fff; border: 1px solid var(--linha); border-radius: 12px;
+  padding: 15px 17px;
+}
+.par .origem {
+  font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--texto-suave); margin-bottom: 6px;
+}
+.par .seta { color: var(--coral); font-weight: 700; margin: 0 6px; }
+.par .destino {
+  font-family: var(--font-title); font-weight: 700; font-size: 1.06rem; color: var(--azul);
+}
+.par .destino .simb { color: var(--turquesa); }
+.par .sub {
+  font-size: 0.85rem; line-height: 1.42; color: var(--texto-suave);
+  margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--linha);
+}
+
+/* ---------- Seis pilares ---------- */
+.pilares { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
+.pilar {
+  background: #fff; border: 1px solid var(--linha); border-radius: 12px;
+  padding: 12px 14px; position: relative;
+}
+.pilar .num {
+  font-family: var(--font-title); font-weight: 800; font-size: 0.78rem;
+  color: #fff; background: var(--azul);
+  width: 24px; height: 24px; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  margin-bottom: 7px;
+}
+.pilar:nth-child(3n+2) .num { background: var(--turquesa); }
+.pilar:nth-child(3n) .num { background: var(--mata); }
+.pilar h4 {
+  font-family: var(--font-title); font-size: 0.9rem; font-weight: 700;
+  margin: 0 0 5px; color: var(--azul);
+}
+.pilar p { font-size: 0.8rem; line-height: 1.36; color: var(--texto-suave); margin: 0; }
+.pilar .mini {
+  width: 100%; height: 96px; object-fit: cover; object-position: center 32%;
+  border-radius: 7px; margin-top: 9px;
+}
+
+/* ---------- Referências ---------- */
+.refs { columns: 2; column-gap: 34px; font-size: 0.74rem; line-height: 1.5; color: #B9C6D4; }
+.refs li { margin-bottom: 5px; break-inside: avoid; }
+.refs i { color: #DFE7EF; }
+
+/* =========================================================
+   SLIDES ESCUROS — somente capa (1) e encerramento (10)
+   ========================================================= */
+.reveal section.dark {
+  background: var(--azul);
+  color: var(--papel);
+}
+.reveal section.dark h1, .reveal section.dark h2, .reveal section.dark h3 { color: var(--papel); }
+
+/* --- Capa --- */
+.capa { display: grid; grid-template-columns: 1.15fr 0.85fr; height: 100%; align-items: center; gap: 34px; }
+.capa .olho {
+  font-size: 0.76rem; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--turquesa); font-weight: 600; margin-bottom: 14px;
+}
+.capa h1 {
+  font-size: 2.7rem; line-height: 1.1; font-weight: 800; margin: 0 0 16px;
+}
+.capa .regua { width: 84px; height: 5px; background: var(--coral); border-radius: 3px; margin-bottom: 18px; }
+.capa .nomes { list-style: none; padding: 0; margin: 0 0 18px; columns: 1; }
+.capa .nomes li { font-size: 1.02rem; color: #E8EEF4; margin-bottom: 7px; padding-left: 16px; position: relative; }
+.capa .nomes li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 7px; height: 7px; background: var(--turquesa); border-radius: 50%; }
+.capa .turma { font-size: 0.92rem; color: #9FB3C6; line-height: 1.55; }
+.capa .turma b { color: var(--papel); font-weight: 600; }
+.capa .foto { position: relative; height: 430px; border-radius: 16px; overflow: hidden; border: 1px solid rgba(248,249,250,0.16); }
+.capa .foto img { width: 100%; height: 100%; object-fit: cover; }
+.capa .foto figcaption {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  font-size: 0.68rem; color: #CFE6E2; padding: 26px 14px 10px;
+  background: linear-gradient(to top, rgba(10,37,64,0.92), rgba(10,37,64,0));
+}
+
+/* --- Encerramento --- */
+.sintese { max-width: 24ch; }
+.sintese .frase {
+  font-family: var(--font-title); font-weight: 700; font-size: 1.6rem; line-height: 1.3;
+  color: var(--papel); margin: 0 0 16px;
+}
+.sintese .frase em { color: var(--coral); font-style: normal; }
+.encerramento { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; height: 100%; align-items: center; }
+.rodape-escuro { font-size: 0.82rem; color: #A9BDCf; letter-spacing: 0.06em; font-weight: 500; }
+
+/* ---------- Rodapé dos slides claros ---------- */
+.notas-rodape {
+  position: absolute; bottom: 16px; left: 0; right: 0;
+  padding: 0 44px;                 /* alinha com a margem interna do slide */
+  font-size: 0.72rem; color: var(--texto-suave); letter-spacing: 0.03em;
+  line-height: 1.45;
+}
+.notas-rodape .credito-foto { float: right; color: #8496A6; }
+
+/* ---------- Ajustes do reveal ---------- */
+.reveal .slides > section { padding: 34px 44px; box-sizing: border-box; }
+
+/* Só o slide visível vira flex: assim o conteúdo é centralizado verticalmente.
+   O reveal.js grava display="block" inline na seção presente, por isso !important. */
+.reveal .slides > section.present {
+  height: 100% !important;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;         /* distribui o espaço vazio nos dois topos */
+}
+.reveal .controls { color: var(--turquesa); }
+.reveal .controls svg { fill: var(--turquesa); opacity: 0.85; }
+.reveal .controls .navigate-right,
+.reveal .controls .navigate-left,
+.reveal .controls .navigate-up,
+.reveal .controls .navigate-down { opacity: 0.75; }
+.reveal .controls .navigate-right.enabled,
+.reveal .controls .navigate-left.enabled,
+.reveal .controls .navigate-up.enabled,
+.reveal .controls .navigate-down.enabled { opacity: 1; }
+.reveal .progress { color: var(--turquesa); height: 3px; }
+.reveal .slide-number { font-family: var(--font-body); font-size: 12px; color: #8496A6; background: transparent; }
