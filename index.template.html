@@ -8,6 +8,32 @@
 <link rel="stylesheet" href="vendor/reset.css">
 <link rel="stylesheet" href="vendor/reveal.css">
 <link rel="stylesheet" href="theme.css">
+<style>
+.reveal section.pilar-slide { padding: 0 !important; }
+.reveal section.pilar-slide .kicker { position: absolute; left: 44px; top: 40px; margin: 0; z-index: 3; }
+.reveal section.pilar-slide h2 { position: absolute; left: 44px; top: 60px; width: calc(100% - 88px); margin: 0; z-index: 3; }
+.reveal section.pilar-slide .grid-2 { position: absolute; left: 44px; right: 44px; top: 122px; bottom: 64px; margin: 0 !important; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+.reveal section.pilar-slide .side-img { height: 100% !important; }
+.reveal section.pilar-slide .side-img img { width: 100%; height: 100%; object-fit: cover; border-radius: 12px; }
+.reveal section.pilar-slide .notas-rodape { position: absolute; bottom: 16px; left: 0; right: 0; padding: 0 44px; }
+</style>
+<style>.reveal section.pilar-slide .pillars-list li { margin-bottom: 10px; display:flex; align-items:center; gap:12px; }</style>
+<style>
+.reveal section.pilar-slide .pillars-list .num,
+.reveal section.pilar-slide .num { font-family:var(--font-title); font-weight:800; font-size:.78rem; color:#fff; background:var(--azul); width:24px; height:24px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; flex:0 0 24px; }
+.reveal section.pilar-slide .pillars-list li:nth-child(3n+2) .num { background:var(--turquesa); }
+.reveal section.pilar-slide .pillars-list li:nth-child(3n) .num { background:var(--mata); }
+</style>
+<style>
+.reveal section.pilar-slide .pillars-list { font-size:1.28rem; line-height:1.5; }
+.reveal section.pilar-slide .pillars-list li { margin-bottom:26px; display:flex; align-items:center; gap:14px; }
+.reveal section.pilar-slide .pillars-list .num { width:30px; height:30px; flex:0 0 30px; font-size:.92rem; }
+</style>
+<style>
+.reveal section.pilar-slide .pillar-title { margin:0 0 10px; display:flex; align-items:center; gap:14px; font-size:1.18rem; font-weight:700; line-height:1.25; }
+.reveal section.pilar-slide .pillar-title .num { width:26px; height:26px; flex:0 0 26px; }
+</style>
+
 </head>
 <body>
 
@@ -323,48 +349,81 @@
         <span style="opacity:.85"> · Figura: Eden et al. (2022), CC BY 4.0.</span></p>
     </section>
 
-    <section>
+    <section class="pilar-slide pilar-s12" data-transition="none">
       <div class="kicker">Síntese estratégica para conservação</div>
       <h2>Seis pilares da conservação insular contemporânea</h2>
-
-      <div class="pilares" style="margin-top:16px">
-        <div class="pilar">
-          <span class="num">1</span>
-          <h4>Área e heterogeneidade</h4>
-          <p>Preservar a variabilidade de microhabitats para maximizar a capacidade de suporte.</p>
-        </div>
-        <div class="pilar">
-          <span class="num">2</span>
-          <h4>Conectividade funcional</h4>
-          <p>Manejar a qualidade da matriz para reduzir a resistência ao deslocamento das espécies nativas.</p>
-        </div>
-        <div class="pilar">
-          <span class="num">3</span>
-          <h4>Traços funcionais</h4>
-          <p>479 populações de morcegos caribenhos: sobrevivência ao desmatamento interage com massa
-            corporal e elevação — respostas à área não são lineares <i>(Rayfield et al., 2026)</i>.</p>
-          <img class="mini" src="assets/morcego.jpg" alt="Morcego-do-novo-mundo">
-        </div>
-        <div class="pilar">
-          <span class="num">4</span>
-          <h4>Histórico de perturbação</h4>
-          <p>Idade da fragmentação e legados de uso do solo moldam o que restou — e o que restará.</p>
-        </div>
-        <div class="pilar">
-          <span class="num">5</span>
-          <h4>Débito de extinção</h4>
-          <p>Fragmentos com espécies “funcionalmente mortas”: populações já abaixo do limiar de
-            viabilidade por perda de área passada.</p>
-        </div>
-        <div class="pilar">
-          <span class="num">6</span>
-          <h4>Monitoramento distinto</h4>
-          <p>Separar rigorosamente nativas, endêmicas e exóticas introduzidas nas contagens de riqueza.</p>
-        </div>
+      <div class="pillar-zone">
+        <ul class="pillars-list" style="list-style:none;margin:0;padding:0">
+        <li class="pillar-item"><span class="num">1</span> Área e heterogeneidade</li>
+        <li class="pillar-item"><span class="num">2</span> Conectividade funcional</li>
+        <li class="pillar-item"><span class="num">3</span> Traços funcionais</li>
+        <li class="pillar-item"><span class="num">4</span> Histórico de perturbação</li>
+        <li class="pillar-item"><span class="num">5</span> Débito de extinção</li>
+        <li class="pillar-item"><span class="num">6</span> Monitoramento distinto</li>
+        </ul>
       </div>
+      <aside class="side-img"><img src="assets/pilares/p12_visao_geral.jpg" alt="Paisagem de área de conservação protegida" loading="lazy"></aside>
+      <p class="pilar-foot">Efeito de resgate (Brown &amp; Kodric-Brown, 1977): a imigração repõe indivíduos — mas corredores também podem levar patógenos, invasoras e fogo.</p>
+    </section>
 
-      <div class="notas-rodape">Efeito de resgate (Brown &amp; Kodric-Brown, 1977): a imigração repõe
-        indivíduos — mas corredores também podem levar patógenos, invasoras e fogo.</div>
+    <section class="pilar-slide" data-transition="none">
+      <div class="kicker">Síntese estratégica para conservação</div>
+      <h2>Seis pilares da conservação insular contemporânea</h2>
+      <div class="pillar-zone">
+        <p class="pillar-item pillar-title"><span class="num">1</span> Área e heterogeneidade</p>
+        <div class="pillar-body"><p>Manter área + qualidade + heterogeneidade. Fragmentos grandes sustentam populações maiores e menor risco de extinção; variedade de microhabitats eleva a capacidade de suporte. Área sozinha não basta.</p></div>
+      </div>
+      <aside class="side-img"><img src="assets/pilares/p1_area.jpg" alt="Área e heterogeneidade" loading="lazy"></aside>
+    </section>
+
+    <section class="pilar-slide" data-transition="none">
+      <div class="kicker">Síntese estratégica para conservação</div>
+      <h2>Seis pilares da conservação insular contemporânea</h2>
+      <div class="pillar-zone">
+        <p class="pillar-item pillar-title"><span class="num">2</span> Conectividade funcional</p>
+        <div class="pillar-body"><p>Manejar matriz + corredores para reduzir resistência; aumentar conectividade funcional. Efeito de resgate. Mas conectividade nem sempre é benéfica: propaga patógenos, invasoras, fogo. Considerar espécies-alvo.</p></div>
+      </div>
+      <aside class="side-img"><img src="assets/pilares/p2_conectividade.jpg" alt="Conectividade funcional" loading="lazy"></aside>
+    </section>
+
+    <section class="pilar-slide" data-transition="none">
+      <div class="kicker">Síntese estratégica para conservação</div>
+      <h2>Seis pilares da conservação insular contemporânea</h2>
+      <div class="pillar-zone">
+        <p class="pillar-item pillar-title"><span class="num">3</span> Traços funcionais</p>
+        <div class="pillar-body"><p>Avaliar quem persiste/coloniza pelos traços (dispersão, massa corporal, tolerância, fenologia). Duas ilhas com mesma riqueza respondem diferente. Morcegos: sobrevivência ao desmatamento × massa × elevação (Rayfield et al., 2026); biogeografia funcional (Schrader 2021/2026).</p></div>
+      </div>
+      <aside class="side-img"><img src="assets/morcego.jpg" alt="Traços funcionais" loading="lazy"></aside>
+    </section>
+
+    <section class="pilar-slide" data-transition="none">
+      <div class="kicker">Síntese estratégica para conservação</div>
+      <h2>Seis pilares da conservação insular contemporânea</h2>
+      <div class="pillar-zone">
+        <p class="pillar-item pillar-title"><span class="num">4</span> Histórico de perturbação</p>
+        <div class="pillar-body"><p>Considerar histórico de perturbação, idade da fragmentação, trajetória da paisagem, legados de uso do solo, distúrbio, introdução de espécies. Fragmentos novos ≠ antigos.</p></div>
+      </div>
+      <aside class="side-img"><img src="assets/pilares/p4_historico.jpg" alt="Histórico de perturbação" loading="lazy"></aside>
+    </section>
+
+    <section class="pilar-slide" data-transition="none">
+      <div class="kicker">Síntese estratégica para conservação</div>
+      <h2>Seis pilares da conservação insular contemporânea</h2>
+      <div class="pillar-zone">
+        <p class="pillar-item pillar-title"><span class="num">5</span> Débito de extinção</p>
+        <div class="pillar-body"><p>Riqueza presente não = condição estável. Espécies comprometidas podem sumir depois. Precisa de séries temporais + história de uso + tamanho/qualidade + dados demográficos.</p></div>
+      </div>
+      <aside class="side-img"><img src="assets/pilares/p5_debito.jpg" alt="Débito de extinção" loading="lazy"></aside>
+    </section>
+
+    <section class="pilar-slide" data-transition="none">
+      <div class="kicker">Síntese estratégica para conservação</div>
+      <h2>Seis pilares da conservação insular contemporânea</h2>
+      <div class="pillar-zone">
+        <p class="pillar-item pillar-title"><span class="num">6</span> Monitoramento distinto</p>
+        <div class="pillar-body"><p>Monitorar nativas, endêmicas e exóticas introduzidas separadamente. Acompanhar colonizações, extinções, abundância e mudanças na composição. Riqueza total pode ocultar substituição nativa→exótica.</p></div>
+      </div>
+      <aside class="side-img"><img src="assets/pilares/p6_monitoramento.jpg" alt="Monitoramento distinto" loading="lazy"></aside>
     </section>
 
     <section class="dark">
