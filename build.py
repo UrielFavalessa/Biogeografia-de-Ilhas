@@ -146,8 +146,8 @@ def svg_equilibrio() -> str:
     parts.append(f'<rect x="398" y="56" width="242" height="64" rx="9" fill="#FFFFFF" '
                  f'stroke="{CORAL}" stroke-width="1.6"/>')
     parts.append(txt(414, 78, "Equilíbrio dinâmico:", 13, AZUL, "start", 700, cls="titulo"))
-    parts.append(txt(414, 97, "S* é constante, mas as espécies se", 12.5, SUAVE))
-    parts.append(txt(414, 113, "trocaram ao longo do tempo (T*)", 12.5, SUAVE))
+    parts.append(txt(414, 97, "A riqueza oscila em torno de S*.", 12.5, SUAVE))
+    parts.append(txt(414, 113, "A composição muda (turnover).", 12.5, SUAVE))
 
     parts.append("</svg>")
     return "".join(parts)
@@ -220,7 +220,7 @@ def svg_recolonizacao() -> str:
     Y = lambda s: y1 - (s / S_MAX) * (y1 - y0)
 
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" '
-             f'class="grafico" role="img" aria-label="Curvas de recolonização das seis ilhas de manguezal">']
+             f'class="grafico" role="img" aria-label="Curvas esquemáticas da recolonização das ilhas de manguezal">']
 
     # grade
     for s in (5, 10, 15):
@@ -241,7 +241,7 @@ def svg_recolonizacao() -> str:
     pre = 11.6
     parts.append(f'<line x1="{x0}" y1="{Y(pre):.1f}" x2="{x1}" y2="{Y(pre):.1f}" '
                  f'stroke="{AZUL}" stroke-width="1.6" stroke-dasharray="6 5" opacity="0.75"/>')
-    parts.append(txt(x0 + 6, Y(pre) - 9, "riqueza pré-fumigação", 12.5, AZUL, "start", 600))
+    parts.append(txt(x0 + 6, Y(pre) - 9, "riqueza de referência", 12.5, AZUL, "start", 600))
 
     # marco de 250 dias
     parts.append(f'<line x1="{X(250):.1f}" y1="{y0}" x2="{X(250):.1f}" y2="{y1}" '
@@ -276,7 +276,7 @@ def svg_recolonizacao() -> str:
 
     # legenda (duas linhas empilhadas, abaixo do rótulo do eixo X)
     parts.append(f'<circle cx="{x0 + 6}" cy="430" r="5.5" fill="{TURQUESA}"/>')
-    parts.append(txt(x0 + 20, 434, "5 ilhas — riqueza recuperada em ≈ 250 dias", 13, AZUL, "start", 500))
+    parts.append(txt(x0 + 20, 434, "5 ilhas — riqueza semelhante à das ilhas não tratadas em ≈ 250 dias", 13, AZUL, "start", 500))
     parts.append(f'<circle cx="{x0 + 6}" cy="452" r="5.5" fill="{CORAL}"/>')
     parts.append(txt(x0 + 20, 456, "ilha mais distante — recolonização mais lenta", 13, AZUL, "start", 500))
     parts.append("</svg>")
@@ -434,7 +434,7 @@ def svg_tenda() -> str:
 
 # ================================================================ 7. ANTROPOCENO
 def svg_antropoceno() -> str:
-    """Imigração antropogênica e homogeneização biótica — Gleditsch et al. (2022)."""
+    """Imigração antropogênica e homogeneização biótica — Gleditsch et al. (2023)."""
     W, H = 460, 232
     x0, x1, y0, y1 = 62, 436, 34, 168
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" '
@@ -471,7 +471,7 @@ def svg_antropoceno() -> str:
     parts.append(txt(20, (y0 + y1) / 2, "taxa de imigração aparente", 12, AZUL, "middle", 600,
                      transform=f"rotate(-90 20 {(y0 + y1) / 2})"))
     parts.append(txt(x0, 214, "riqueza local ↑  ·  homogeneização biótica", 12, AZUL, "start", 600))
-    parts.append(txt(W - 4, 214, "Gleditsch et al., 2022", 10.5, SUAVE, "end", 500))
+    parts.append(txt(W - 4, 214, "Gleditsch et al., 2023", 10.5, SUAVE, "end", 500))
     parts.append("</svg>")
     return "".join(parts)
 

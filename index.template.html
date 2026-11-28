@@ -9,29 +9,60 @@
 <link rel="stylesheet" href="vendor/reveal.css">
 <link rel="stylesheet" href="theme.css">
 <style>
-.reveal section.pilar-slide { padding: 0 !important; }
+.reveal section.pilar-slide {
+  --pillar-row-height: calc(1.92rem + 26px);
+  padding: 0 !important;
+}
 .reveal section.pilar-slide .kicker { position: absolute; left: 44px; top: 40px; margin: 0; z-index: 3; }
 .reveal section.pilar-slide h2 { position: absolute; left: 44px; top: 60px; width: calc(100% - 88px); margin: 0; z-index: 3; }
-.reveal section.pilar-slide .grid-2 { position: absolute; left: 44px; right: 44px; top: 122px; bottom: 64px; margin: 0 !important; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
-.reveal section.pilar-slide .side-img { height: 100% !important; }
-.reveal section.pilar-slide .side-img img { width: 100%; height: 100%; object-fit: cover; border-radius: 12px; }
+.reveal section.pilar-slide .grid-2 {
+  position: absolute;
+  inset: 122px 44px 64px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: minmax(0, 1fr);
+  gap: 28px;
+}
+.reveal section.pilar-slide .side-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
 .reveal section.pilar-slide .notas-rodape { position: absolute; bottom: 16px; left: 0; right: 0; padding: 0 44px; }
-</style>
-<style>.reveal section.pilar-slide .pillars-list li { margin-bottom: 10px; display:flex; align-items:center; gap:12px; }</style>
-<style>
-.reveal section.pilar-slide .pillars-list .num,
-.reveal section.pilar-slide .num { font-family:var(--font-title); font-weight:800; font-size:.78rem; color:#fff; background:var(--azul); width:24px; height:24px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; flex:0 0 24px; }
-.reveal section.pilar-slide .pillars-list li:nth-child(3n+2) .num { background:var(--turquesa); }
-.reveal section.pilar-slide .pillars-list li:nth-child(3n) .num { background:var(--mata); }
-</style>
-<style>
-.reveal section.pilar-slide .pillars-list { font-size:1.28rem; line-height:1.5; }
-.reveal section.pilar-slide .pillars-list li { margin-bottom:26px; display:flex; align-items:center; gap:14px; }
-.reveal section.pilar-slide .pillars-list .num { width:30px; height:30px; flex:0 0 30px; font-size:.92rem; }
-</style>
-<style>
-.reveal section.pilar-slide .pillar-title { margin:0 0 10px; display:flex; align-items:center; gap:14px; font-size:1.18rem; font-weight:700; line-height:1.25; }
-.reveal section.pilar-slide .pillar-title .num { width:26px; height:26px; flex:0 0 26px; }
+
+.reveal section.pilar-slide .pillar-content,
+.reveal section.pilar-slide .pillars-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: repeat(6, var(--pillar-row-height));
+}
+.reveal section.pilar-slide .pillar-content { align-content: center; }
+.reveal section.pilar-slide .pillars-list { grid-row: 1 / -1; list-style: none; margin: 0; padding: 0; }
+.reveal section.pilar-slide .pillar-item {
+  display: flex;
+  align-items: center;
+  align-self: start;
+  gap: 14px;
+  margin: 0;
+  font-size: 1.28rem;
+  line-height: 1.5;
+}
+.reveal section.pilar-slide .pillar-item .num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--pillar-color, var(--azul));
+  color: #fff;
+  font: 800 .92rem var(--font-title);
+}
+.reveal section.pilar-slide .pillars-list li:nth-child(3n+2) { --pillar-color: var(--turquesa); }
+.reveal section.pilar-slide .pillars-list li:nth-child(3n) { --pillar-color: var(--mata); }
+.reveal section.pilar-slide .pillar-body { margin: 10px 0 0; font-size: .95rem; line-height: 1.5; }
+.reveal section.pilar-slide .pilar-note { margin: 10px 0 0; font-size: .72rem; color: var(--texto-suave); }
 </style>
 
 </head>
@@ -69,17 +100,17 @@
       <div class="kicker">Problematização e ecologia de comunidades</div>
       <h2>O que faz uma ilha ser uma ilha?</h2>
 
-      <div class="pergunta">“Por que a riqueza de espécies varia de forma tão drástica entre diferentes locais do planeta?”<br><span style="font-size:.78em;font-weight:500;opacity:.92">Pergunta-guia: <b>por que uma ilha pequena e distante tem menos espécies do que uma ilha grande e perto do continente?</b></span></div>
+      <div class="pergunta">“Por que a riqueza de espécies varia de forma tão drástica entre diferentes locais do planeta?”<br><span style="font-size:.78em;font-weight:500;opacity:.92">Pergunta-guia: <b>por que uma ilha pequena e distante tende a ter menos espécies do que uma ilha grande e próxima do continente?</b></span></div>
 
       <div class="grid-2" style="margin-top:20px">
         <div class="card foto-card">
           <div class="photo">
-            <img src="assets/atol_pacifico.jpg" alt="Atóil oceânico">
+            <img src="assets/atol_pacifico.jpg" alt="Atol oceânico">
             <span class="rotulo">Ilha oceânica</span>
           </div>
           <div class="corpo">
-            <p><b>Barreira aquática rígida.</b> O oceano isola de forma intensa a maioria dos
-            organismos terrestres: a chegada depende quase só de dispersão ativa.</p>
+            <p><b>Barreira oceânica.</b> O oceano dificulta a chegada de organismos terrestres.
+            Dependendo da espécie, eles podem chegar por voo ou por transporte passivo pelo vento ou pela água.</p>
           </div>
         </div>
 
@@ -152,7 +183,6 @@
       <div class="notas-rodape">
         Chegada de convidados = <b>imigração (I)</b> · Saída = <b>extinção local (E)</b> — a festa
         estabiliza quando as duas taxas se igualam, mesmo com pessoas sempre circulando.
-        <br><span style="opacity:.82">Analogia didática da <b>Sugestão de Ensino</b> (não no resumo); vem <b>antes</b> do gráfico — não se começa com gráfico.</span>
       </div>
     </section>
 
@@ -165,13 +195,9 @@
         <b>ilha</b> = descontinuidade do habitat adequado.</p>
 
       <ul class="bullets" style="margin-top:12px">
-        <li><b>Origem</b>: raízes em <b>Darwin</b> (1839/1859; Galápagos) e <b>Alfred Russel Wallace</b> —
-          <i>Island Life</i> (1880), "pai da biogeografia"; fundações do séc. XX (Mayr, Darlington, Preston, Wilson).</li>
-        <li><b>Campo moderno + teoria testável</b>: <b>MacArthur & Wilson, 1963 + 1967</b>
-          (<i>The Theory of Island Biogeography</i>) criam a forma quantitativa.
-          <i>Formulação moderna, não invenção do zero.</i></li>
-        <li><b>Teoria de MacArthur & Wilson</b> (próximo): imigração (I) × extinção (E) → equilíbrio
-          dinâmico S*; <i>turnover</i> T*; <i>pool</i> regional; área + isolamento; <b>S = c·A<sup>z</sup></b>.</li>
+        <li><b>Da história natural</b> — Darwin e Wallace observaram padrões de distribuição das espécies em ilhas.</li>
+        <li><b>A um modelo testável</b> — MacArthur e Wilson (1963, 1967) usaram a imigração e a extinção local
+          para prever como a área e o isolamento afetam a riqueza de espécies.</li>
       </ul></div>
         <div class="side-img"><img src="assets/s5_ilha.jpg" alt="Ilha Elephant por Landsat 8 (NASA) — ilha isolada" loading="lazy" style="width:100%;height:100%;min-height:260px;object-fit:cover;border-radius:12px;display:block"></div>
       </div>
@@ -189,13 +215,12 @@
 
         <div>
           <ul class="bullets">
-            <li><strong>Imigração (I):</strong> cai com o isolamento. Ilhas próximas do
-              <span class="termo">pool</span> regional recebem mais propágulos — e cada chegada
-              tem menos chance de ser de espécie ainda ausente.</li>
-            <li class="e"><strong>Extinção (E):</strong> cresce com a pressão sobre a área.
-              Ilhas pequenas sustentam populações menores e flutuam mais — e se extinguem mais.</li>
-            <li class="m"><strong>Turnover (T*):</strong> no equilíbrio a riqueza fica constante,
-              mas a identidade das espécies muda continuamente.</li>
+            <li><strong>Imigração (I)</strong> — O isolamento dificulta a chegada. Quanto mais espécies
+              já vivem na ilha, menos espécies da região restam para colonizá-la.</li>
+            <li class="e"><strong>Extinção (E)</strong> — Ilhas menores tendem a sustentar populações menores,
+              mais sujeitas à extinção local.</li>
+            <li class="m"><strong>Turnover (T*)</strong> — No equilíbrio, a riqueza oscila em torno de um valor médio
+              enquanto a composição muda pela entrada e pela perda de espécies.</li>
           </ul>
 
           <div class="card" style="margin-top:6px">
@@ -207,7 +232,7 @@
         </div>
       </div>
     
-      <p class="notas-rodape" style="margin-top:8px"><b>Não é receita nem verdade absoluta:</b> área + isolamento explicam muito, não tudo (matriz, história geológica, especiação, qualidade do habitat, interações, traços funcionais). <b>Ponto de partida, não receita.</b></p>
+      <p class="notas-rodape" style="margin-top:8px"><b>Limites do modelo.</b> A riqueza também depende da matriz, da história geológica, da qualidade do habitat e dos traços das espécies.</p>
 </section>
 
     <section>
@@ -227,10 +252,10 @@
             <li><strong>Desenho experimental:</strong> remoção completa da fauna de artrópodes
               terrestres por <span class="termo">fumigação controlada</span> em 6 ilhas — a
               recolonização é observada <b>a partir do zero</b>.</li>
-            <li class="e"><strong>Rigor:</strong> sem inferências indiretas: mesma ilha,
-              antes e depois, com monitoramento direto da chegada de espécies.</li>
-            <li class="m"><strong>Base do teste:</strong> Simberloff &amp; Wilson (1969, 1970)
-              submeteram as previsões de <i>I</i> e <i>E</i> à natureza.</li>
+            <li class="e"><strong>Comparação</strong> — Os pesquisadores acompanharam a recolonização das ilhas
+              tratadas e compararam os resultados com observações em ilhas não tratadas.</li>
+            <li class="m"><strong>Objetivo</strong> — Testar se a riqueza volta a se estabilizar enquanto
+              espécies continuam a chegar e a desaparecer localmente (Simberloff e Wilson, 1969, 1970).</li>
           </ul>
           <!--SVG:TENDA-->
         </div>
@@ -244,18 +269,17 @@
       <div class="grid-2-60" style="margin-top:8px">
         <div>
           <!--SVG:RECOL-->
-          <div class="rodape-grafico">Monitoramento de 250 a 730 dias · ilhas ST2, E1, E2, E3, E7 e E9 ·
-            Simberloff &amp; Wilson, 1969, 1970</div>
+          <div class="rodape-grafico">Curvas esquemáticas com valores ilustrativos. Seis ilhas no estudo inicial e
+            quatro no censo ao fim do segundo ano (Simberloff e Wilson, 1969, 1970).</div>
         </div>
         <div>
           <ul class="bullets">
-            <li><strong>≈ 250 dias:</strong> cinco das seis ilhas retornam a um número de espécies
-              muito próximo do <span class="termo">pré-fumigação</span>.</li>
-            <li class="e"><strong>Ilha mais distante:</strong> recolonia mais devagar — confirmação
-              direta de que o isolamento reduz a taxa de imigração <i>I</i>.</li>
-            <li class="m"><strong>Nem tudo é número:</strong> a riqueza se estabiliza, mas as
-              espécies continuam se trocando (<span class="termo">turnover</span>, 1970) e a
-              abundância total leva mais tempo para retornar.</li>
+            <li><strong>Por volta de 250 dias</strong> — Cinco das seis ilhas tinham riqueza semelhante à
+              das ilhas não tratadas, embora as densidades populacionais ainda fossem baixas.</li>
+            <li class="e"><strong>Ilha mais distante</strong> — A recolonização foi mais lenta, um resultado
+              consistente com o efeito do isolamento sobre a imigração.</li>
+            <li class="m"><strong>Riqueza e composição</strong> — Do primeiro para o segundo ano, a riqueza
+              mudou pouco nas quatro ilhas monitoradas, enquanto espécies continuaram a chegar e a desaparecer localmente.</li>
           </ul>
         </div>
       </div>
@@ -272,8 +296,9 @@
             <img src="assets/gastropode.jpg" alt="Gastrópode marinho de ilha oceânica">
             <div>
               <h3>Gastrópodes do Atlântico Sudoeste</h3>
-              <p>Fernando de Noronha se ajusta ao equilíbrio clássico; Trindade e Atol das Rocas
-                desviam por idade geológica e cadeias de montes submarinos <i>(Barroso et al., 2016)</i>.</p>
+              <p>Noronha se ajustou aos dois modelos. Trindade se ajustou quando a distância foi medida até o recife
+                mais próximo. Rocas destoou nos dois casos. Montes submarinos podem facilitar a chegada de espécies a Trindade
+                <i>(Barroso et al., 2016)</i>.</p>
             </div>
           </div>
         </div>
@@ -282,8 +307,8 @@
           <!--SVG:FISSAO-->
           <div class="rodape-grafico">Ilhas de fusão-fissão sob ciclos glaciais · Ávila et al., 2025</div>
           <ul class="bullets" style="margin-top:12px">
-            <li class="m"><strong>Distância atual ≠ conectividade histórica:</strong> no Pleistoceno,
-              plataformas rasas uniam ilhas vizinhas; no Holoceno, a subida do mar as isolou.</li>
+            <li class="m"><strong>Conectividade ao longo do tempo</strong> — Em períodos glaciais, o nível do mar
+              mais baixo permitiu a ligação entre algumas ilhas vizinhas. Quando o mar subiu, elas voltaram a se separar.</li>
           </ul>
         </div>
       </div>
@@ -309,16 +334,16 @@
         </div>
 
         <div class="card coral">
-          <h3>Antropoceno: imigração fora de controle</h3>
+          <h3>Antropoceno e introdução de espécies</h3>
           <!--SVG:ANTRO-->
-          <p style="margin-top:8px;font-size:.92rem">Tráfico e comércio alteram artificialmente
-            <b>I</b>: riqueza local pode subir enquanto a biota nativa degrada —
-            <i>homogeneização biótica</i> <i>(Gleditsch et al., 2022)</i>.</p>
+          <p style="margin-top:8px;font-size:.92rem">Espécies introduzidas pelo comércio e pelo transporte
+            podem elevar a riqueza local mesmo com perdas de nativas <i>(Gleditsch et al., 2023)</i>.
+            A <i>homogeneização biótica</i> ocorre quando comunidades de ilhas diferentes ficam mais parecidas.</p>
           <div class="evidencia" style="margin-top:10px">
-            <img src="assets/sapo_touro.jpg" alt="Sapo-touro, espécie exótica">
+            <img src="assets/sapo_touro.jpg" alt="Sapo-cururu (Rhinella marina)">
             <div>
-              <p><b>Sapo-touro (<i>Rhinella marina</i>):</b> exemplo clássico de espécie exótica
-                introduzida em ilhas — infla a riqueza contada e reorganiza as teias.</p>
+              <p><b>Sapo-cururu (<i>Rhinella marina</i>)</b> — Exemplo de espécie introduzida em ilhas
+                fora de sua área de distribuição nativa.</p>
             </div>
           </div>
         </div>
@@ -331,112 +356,141 @@
       <div class="grid-2" style="margin-top:6px;align-items:stretch;flex:1">
         <div>
           <p class="lead"><b>Metacomunidade</b> (Leibold et al., 2004): conjunto de <b>comunidades locais
-            conectadas pela dispersão de múltiplas espécies que podem interagir entre si</b>. A composição
-            local não depende só do ambiente local — a <b>dispersão</b> também importa.</p>
+            conectadas pela dispersão de várias espécies que podem interagir entre si</b>. A composição local
+            depende tanto das <b>condições do local</b> quanto da <b>dispersão entre comunidades</b>.</p>
           <p style="margin-top:10px;font-size:.9rem;color:var(--azul-claro)">Quatro perspectivas (não exclusivas):</p>
           <ul class="bullets" style="margin-top:4px;font-size:.92rem">
-            <li><b>Dinâmica de manchas</b> (patch dynamics): colonização × competição; persistência regional por extinção/colonização local.</li>
-            <li><b>Seleção de espécies</b> (species sorting): condições ambientais locais favorecem espécies adequadas.</li>
-            <li><b>Efeitos de massa</b> (mass effects): dispersão de <b>fontes</b> mantém espécies em <b>sumidouros</b>; <i>source-sink</i> + efeito de resgate.</li>
-            <li><b>Dinâmica neutra</b> (neutral): espécies ecologicamente equivalentes; dispersão + demografia estocástica (Hubbell, 2001).</li>
+            <li><b>Dinâmica de manchas</b> — Espécies diferem na capacidade de colonizar e competir.</li>
+            <li><b>Seleção de espécies</b> — As condições locais favorecem certas espécies.</li>
+            <li><b>Efeitos de massa</b> — A chegada de indivíduos pode manter populações em locais onde elas declinariam.</li>
+            <li><b>Dinâmica neutra</b> — A dispersão e o acaso moldam a composição quando se assume equivalência ecológica.</li>
           </ul>
         </div>
         <div class="side-img" style="height:100%;display:flex;align-items:stretch"><img src="assets/s11_metacomunidade.png" alt="Reconstrução de metacomunidades (Eden et al., 2022, fig. 4, CC BY 4.0)" loading="lazy" style="width:100%;height:100%;max-height:600px;object-fit:contain;border-radius:12px;display:block;background:#fff;padding:6px"></div>
       </div>
       <p class="nota-slide11" style="margin-top:4px;font-size:.66rem;color:var(--texto-suave);line-height:1.32">
-        <b>Relações:</b> amplia a <b>biogeografia de ilhas</b>; generaliza <b>metapopulação</b> de 1→N espécies;
-        configuração mainland-island = caso-limite; liga-se à <b>conservação</b> (matriz, conectividade, pool regional).
-        <span style="opacity:.85"> · Figura: Eden et al. (2022), CC BY 4.0.</span></p>
+        Figura de Eden et al. (2022), CC BY 4.0.</p>
     </section>
 
-    <section class="pilar-slide pilar-s12" data-transition="none">
+    <section class="pilar-slide">
       <div class="kicker">Síntese estratégica para conservação</div>
       <h2>Seis pilares da conservação insular contemporânea</h2>
-      <div class="pillar-zone">
-        <ul class="pillars-list" style="list-style:none;margin:0;padding:0">
-        <li class="pillar-item"><span class="num">1</span> Área e heterogeneidade</li>
-        <li class="pillar-item"><span class="num">2</span> Conectividade funcional</li>
-        <li class="pillar-item"><span class="num">3</span> Traços funcionais</li>
-        <li class="pillar-item"><span class="num">4</span> Histórico de perturbação</li>
-        <li class="pillar-item"><span class="num">5</span> Débito de extinção</li>
-        <li class="pillar-item"><span class="num">6</span> Monitoramento distinto</li>
-        </ul>
+      <div class="grid-2">
+        <div class="pillar-content">
+          <ul class="pillars-list">
+            <li class="pillar-item"><span class="num">1</span> Área e heterogeneidade</li>
+            <li class="pillar-item"><span class="num">2</span> Conectividade funcional</li>
+            <li class="pillar-item"><span class="num">3</span> Traços funcionais</li>
+            <li class="pillar-item"><span class="num">4</span> Histórico de perturbação</li>
+            <li class="pillar-item"><span class="num">5</span> Débito de extinção</li>
+            <li class="pillar-item"><span class="num">6</span> Monitoramento de nativas e introduzidas</li>
+          </ul>
+        </div>
+        <div class="side-img"><img src="assets/pilares/p12_visao_geral.jpg" alt="Paisagem de área de conservação protegida" loading="lazy"></div>
       </div>
-      <aside class="side-img"><img src="assets/pilares/p12_visao_geral.jpg" alt="Paisagem de área de conservação protegida" loading="lazy"></aside>
-      <p class="pilar-foot">Efeito de resgate (Brown &amp; Kodric-Brown, 1977): a imigração repõe indivíduos — mas corredores também podem levar patógenos, invasoras e fogo.</p>
     </section>
 
-    <section class="pilar-slide" data-transition="none">
+    <section class="pilar-slide">
       <div class="kicker">Síntese estratégica para conservação</div>
       <h2>Seis pilares da conservação insular contemporânea</h2>
-      <div class="pillar-zone">
-        <p class="pillar-item pillar-title"><span class="num">1</span> Área e heterogeneidade</p>
-        <div class="pillar-body"><p>Manter área + qualidade + heterogeneidade. Fragmentos grandes sustentam populações maiores e menor risco de extinção; variedade de microhabitats eleva a capacidade de suporte. Área sozinha não basta.</p></div>
+      <div class="grid-2">
+        <div class="pillar-content">
+            <div class="pillar-detail" style="grid-row: 1 / -1">
+            <p class="pillar-title pillar-item"><span class="num">1</span> Área e heterogeneidade</p>
+            <p class="pillar-body">Preservar a área e a qualidade do habitat. Fragmentos maiores tendem a sustentar populações maiores, e uma variedade de micro-hábitats pode atender às necessidades de mais espécies.</p>
+            <p class="pilar-note"><i>Pilar 1 de 6 · Preservar também a variedade de micro-hábitats.</i></p>
+          </div>
+        </div>
+        <div class="side-img"><img src="assets/pilares/p1_area.jpg" alt="Área e heterogeneidade" loading="lazy"></div>
       </div>
-      <aside class="side-img"><img src="assets/pilares/p1_area.jpg" alt="Área e heterogeneidade" loading="lazy"></aside>
     </section>
 
-    <section class="pilar-slide" data-transition="none">
+    <section class="pilar-slide">
       <div class="kicker">Síntese estratégica para conservação</div>
       <h2>Seis pilares da conservação insular contemporânea</h2>
-      <div class="pillar-zone">
-        <p class="pillar-item pillar-title"><span class="num">2</span> Conectividade funcional</p>
-        <div class="pillar-body"><p>Manejar matriz + corredores para reduzir resistência; aumentar conectividade funcional. Efeito de resgate. Mas conectividade nem sempre é benéfica: propaga patógenos, invasoras, fogo. Considerar espécies-alvo.</p></div>
+      <div class="grid-2">
+        <div class="pillar-content">
+            <div class="pillar-detail" style="grid-row: 2 / -1; --pillar-color: var(--turquesa)">
+            <p class="pillar-title pillar-item"><span class="num">2</span> Conectividade funcional</p>
+            <p class="pillar-body">Manejar a matriz e os corredores para facilitar o deslocamento das espécies-alvo. A chegada de indivíduos pode reduzir o risco de extinção local, o chamado efeito de resgate (Brown e Kodric-Brown, 1977). Corredores também podem facilitar o avanço de invasoras, doenças ou fogo.</p>
+            <p class="pilar-note"><i>Pilar 2 de 6 · Avaliar quem se beneficia das conexões e quais riscos elas trazem.</i></p>
+          </div>
+        </div>
+        <div class="side-img"><img src="assets/pilares/p2_conectividade.jpg" alt="Conectividade funcional" loading="lazy"></div>
       </div>
-      <aside class="side-img"><img src="assets/pilares/p2_conectividade.jpg" alt="Conectividade funcional" loading="lazy"></aside>
     </section>
 
-    <section class="pilar-slide" data-transition="none">
+    <section class="pilar-slide">
       <div class="kicker">Síntese estratégica para conservação</div>
       <h2>Seis pilares da conservação insular contemporânea</h2>
-      <div class="pillar-zone">
-        <p class="pillar-item pillar-title"><span class="num">3</span> Traços funcionais</p>
-        <div class="pillar-body"><p>Avaliar quem persiste/coloniza pelos traços (dispersão, massa corporal, tolerância, fenologia). Duas ilhas com mesma riqueza respondem diferente. Morcegos: sobrevivência ao desmatamento × massa × elevação (Rayfield et al., 2026); biogeografia funcional (Schrader 2021/2026).</p></div>
+      <div class="grid-2">
+        <div class="pillar-content">
+            <div class="pillar-detail" style="grid-row: 3 / -1; --pillar-color: var(--mata)">
+            <p class="pillar-title pillar-item"><span class="num">3</span> Traços funcionais</p>
+            <p class="pillar-body">Traços como capacidade de dispersão, massa corporal e tolerância ajudam a explicar quais espécies colonizam e persistem. Entre morcegos caribenhos, o desmatamento esteve associado a menor persistência local. A relação entre massa corporal e persistência variou com a elevação e a área da ilha (Rayfield et al., 2026).</p>
+            <p class="pilar-note"><i>Pilar 3 de 6 · Ilhas com a mesma riqueza podem abrigar espécies com vulnerabilidades diferentes.</i></p>
+          </div>
+        </div>
+        <div class="side-img"><img src="assets/morcego.jpg" alt="Traços funcionais" loading="lazy"></div>
       </div>
-      <aside class="side-img"><img src="assets/morcego.jpg" alt="Traços funcionais" loading="lazy"></aside>
     </section>
 
-    <section class="pilar-slide" data-transition="none">
+    <section class="pilar-slide">
       <div class="kicker">Síntese estratégica para conservação</div>
       <h2>Seis pilares da conservação insular contemporânea</h2>
-      <div class="pillar-zone">
-        <p class="pillar-item pillar-title"><span class="num">4</span> Histórico de perturbação</p>
-        <div class="pillar-body"><p>Considerar histórico de perturbação, idade da fragmentação, trajetória da paisagem, legados de uso do solo, distúrbio, introdução de espécies. Fragmentos novos ≠ antigos.</p></div>
+      <div class="grid-2">
+        <div class="pillar-content">
+            <div class="pillar-detail" style="grid-row: 4 / -1">
+            <p class="pillar-title pillar-item"><span class="num">4</span> Histórico de perturbação</p>
+            <p class="pillar-body">Fragmentos de tamanho semelhante podem abrigar comunidades diferentes por causa da história de uso do solo, do tempo desde a fragmentação e da introdução de espécies.</p>
+            <p class="pilar-note"><i>Pilar 4 de 6 · Considerar como a paisagem chegou à condição atual.</i></p>
+          </div>
+        </div>
+        <div class="side-img"><img src="assets/pilares/p4_historico.jpg" alt="Histórico de perturbação" loading="lazy"></div>
       </div>
-      <aside class="side-img"><img src="assets/pilares/p4_historico.jpg" alt="Histórico de perturbação" loading="lazy"></aside>
     </section>
 
-    <section class="pilar-slide" data-transition="none">
+    <section class="pilar-slide">
       <div class="kicker">Síntese estratégica para conservação</div>
       <h2>Seis pilares da conservação insular contemporânea</h2>
-      <div class="pillar-zone">
-        <p class="pillar-item pillar-title"><span class="num">5</span> Débito de extinção</p>
-        <div class="pillar-body"><p>Riqueza presente não = condição estável. Espécies comprometidas podem sumir depois. Precisa de séries temporais + história de uso + tamanho/qualidade + dados demográficos.</p></div>
+      <div class="grid-2">
+        <div class="pillar-content">
+            <div class="pillar-detail" style="grid-row: 5 / -1; --pillar-color: var(--turquesa)">
+            <p class="pillar-title pillar-item"><span class="num">5</span> Débito de extinção</p>
+            <p class="pillar-body">A perda de habitat pode causar extinções locais com atraso (Tilman et al., 1994). Algumas espécies ainda estão presentes, mas podem desaparecer mais tarde. Para avaliar esse risco, combine dados populacionais de vários anos e o histórico do habitat.</p>
+            <p class="pilar-note"><i>Pilar 5 de 6 · A riqueza atual pode ocultar perdas futuras.</i></p>
+          </div>
+        </div>
+        <div class="side-img"><img src="assets/pilares/p5_debito.jpg" alt="Débito de extinção" loading="lazy"></div>
       </div>
-      <aside class="side-img"><img src="assets/pilares/p5_debito.jpg" alt="Débito de extinção" loading="lazy"></aside>
     </section>
 
-    <section class="pilar-slide" data-transition="none">
+    <section class="pilar-slide">
       <div class="kicker">Síntese estratégica para conservação</div>
       <h2>Seis pilares da conservação insular contemporânea</h2>
-      <div class="pillar-zone">
-        <p class="pillar-item pillar-title"><span class="num">6</span> Monitoramento distinto</p>
-        <div class="pillar-body"><p>Monitorar nativas, endêmicas e exóticas introduzidas separadamente. Acompanhar colonizações, extinções, abundância e mudanças na composição. Riqueza total pode ocultar substituição nativa→exótica.</p></div>
+      <div class="grid-2">
+        <div class="pillar-content">
+            <div class="pillar-detail" style="grid-row: 6 / -1; --pillar-color: var(--mata)">
+            <p class="pillar-title pillar-item"><span class="num">6</span> Monitoramento de nativas e introduzidas</p>
+            <p class="pillar-body">Acompanhar separadamente as espécies nativas e as introduzidas, com destaque para as endêmicas entre as nativas. Registrar mudanças na abundância e na composição ao longo do tempo.</p>
+            <p class="pilar-note"><i>Pilar 6 de 6 · A riqueza total pode ocultar a substituição de nativas por introduzidas.</i></p>
+          </div>
+        </div>
+        <div class="side-img"><img src="assets/pilares/p6_monitoramento.jpg" alt="Equipe de monitoramento em campo" loading="lazy"></div>
       </div>
-      <aside class="side-img"><img src="assets/pilares/p6_monitoramento.jpg" alt="Monitoramento distinto" loading="lazy"></aside>
     </section>
 
     <section class="dark">
       <div class="kicker" style="color:var(--turquesa)">Encerramento</div>
-      <div class="encerramento" style="margin-top:14px">
+      <div class="encerramento">
         <div class="sintese">
           <p class="frase">A Teoria do Equilíbrio de MacArthur e Wilson segue como uma das
             estruturas conceituais <em>mais poderosas da ecologia</em>.</p>
-          <p style="font-size:.98rem;line-height:1.55;color:#C7D4E1">
-            Enriquecida pelos testes empíricos de Simberloff, pela resistência da matriz, pelas
-            oscilações glaciais e pelas abordagens funcionais e evolutivas modernas, ela fornece a
-            base para planejar <b style="color:#F8F9FA">paisagens sustentáveis no Antropoceno</b>.</p>
-          <p class="rodape-escuro" style="margin-top:18px">Obrigado pela atenção — à disposição para perguntas.</p>
+          <p class="desenvolvimento">
+            Ilhas maiores tendem a abrigar mais espécies, e o isolamento dificulta a chegada de novas espécies.
+            A qualidade do habitat, a história da paisagem e os traços das espécies ajudam a explicar quais
+            chegam e persistem. Esses fatores orientam o planejamento de <b>paisagens sustentáveis no Antropoceno</b>.</p>
+          <p class="rodape-escuro">Obrigado pela atenção — à disposição para perguntas.</p>
         </div>
 
         <div>
@@ -448,18 +502,19 @@
             <li>Simberloff, D. S., &amp; Wilson, E. O. (1970). <i>Ecology</i>, 51(5), 934–937.</li>
             <li>Simberloff, D. S. (1976). <i>Ecology</i>, 57(4), 629–648.</li>
             <li>Brown, J. H., &amp; Kodric-Brown, A. (1977). <i>Ecology</i>, 58(2), 445–449.</li>
+            <li>Tilman, D. et al. (1994). <i>Nature</i>, 371, 65–66.</li>
             <li>Brown, M., &amp; Dinsmore, J. J. (1988). <i>J. Wildl. Manage.</i>, 52(3), 443–447.</li>
             <li>Whittaker, R. J., Triantis, K. A., &amp; Ladle, R. J. (2008). <i>J. Biogeogr.</i>, 35, 977–994.</li>
             <li>Hubbell, S. P. (2001). <i>The Unified Neutral Theory of Biodiversity and
               Biogeography</i>. Princeton University Press.</li>
-            <li>Barroso, C. X. et al. (2016). <i>J. Mar. Biol.</i></li>
+            <li>Barroso, C. X. et al. (2016). <i>Journal of Molluscan Studies</i>, 82(4), 558–563.</li>
             <li>Matthews, T. J. (2021). <i>Q. Rev. Biol.</i>, 96(2), 73–104.</li>
             <li>Schrader, J. (2021). <i>Biological Reviews</i>, 96(6), 2851–2870.</li>
-            <li>Gleditsch, J. M. et al. (2022). <i>Global Ecol. Biogeogr.</i></li>
+            <li>Gleditsch, J. M. et al. (2023). <i>Global Ecol. Biogeogr.</i>, 32(2), 233–249.</li>
             <li>Ávila, S. P. et al. (2025). <i>Frontiers of Biogeography</i>, 18, e141200.</li>
             <li>Helmus, M. R., &amp; Behm, J. E. (2025). <i>Reference Module in Earth Systems
               and Environmental Sciences</i>.</li>
-            <li>Rayfield, K. M. et al. (2026). <i>Evolutionary Journal of the Linnean Society</i>, 5(1).</li>
+            <li>Rayfield, K. M. et al. (2026). <i>Evolutionary Journal of the Linnean Society</i>, 5(1), kzag014.</li>
             <li>Schrader, J. (2026). <i>New Phytologist</i>, 249(2), 751–757.</li>
             <li>Leibold, M. A. et al. (2004). <i>Ecology Letters</i>, 7, 601–613.</li>
             <li>Hanski, I. Metapopulation dynamics. <i>Nature</i>, 396, 41–49, 1998.</li>
@@ -486,9 +541,8 @@
     controlsTutorial: false,
     progress: true,
     slideNumber: 'c/t',
-    transition: 'fade',
-    transitionSpeed: 'fast',
-    backgroundTransition: 'fade',
+    transition: 'none',
+    backgroundTransition: 'none',
     center: false
   });
 </script>

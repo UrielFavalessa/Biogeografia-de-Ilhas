@@ -1,148 +1,66 @@
-### Roteiro de Seminário e Sustentação Oral: Ecologia de Comunidades, Biogeografia de Ilhas e Conservação
+# Roteiro de fala · Biogeografia de ilhas
 
-Este documento apresenta um roteiro estruturado para a condução de um seminário acadêmico de 30 minutos em formato de **apresentação oral sem avaliação** (sem nota; não é defesa de TCC; arguição ao final sem pontuação). A proposta adota uma sequência pedagógica indutiva — iniciando por um problema prático e pela intuição cotidiana antes de formalizar as equações —, mas direciona todo o seu escopo para a exposição acadêmica rigorosa dos conceitos de Ecologia de Comunidades, Biogeografia de Ilhas e Biologia da Conservação contidos na referência principal. A estrutura elimina dinâmicas de avaliação escolar ou testes de classe, substituindo-as por um guia aprofundado de sustentação oral para a etapa de arguição perante a banca avaliadora.
+[Apresentação em HTML](../index.html) · **30 min de exposição** · Perguntas após o encerramento.
 
-#### 1\. Matriz Geral do Seminário e Cronograma de Exposição
+Use as frases abaixo como lembretes de fala. Os horários são acumulados e já incluem as passagens de palavra.
 
-O seminário é dividido em cinco blocos encadeados de exposição oral, seguidos por um guia de sustentação para a fase de debate. São **13 slides**; o tempo total de exposição é **30 minutos** (Blocos 1–5 = 7+7+5+6+5), com arguição à parte. O quadro a seguir sintetiza a alocação de tempo, os conceitos centrais explorados e os recursos visuais recomendados para cada etapa.  
-Bloco Temporal,Fase Pedagógica / Tema,Conceitos Fundamentais,Recurso Visual Requerido  
-00:00 – 07:00,1. Problematização e Ecologia de Comunidades,"Riqueza, abundância, descontinuidade de habitat, ilhas oceânicas vs. ilhas de habitat, processos demográficos e estocásticos, definição de comunidade, o que se estuda, metacomunidade, metapopulação.",Imagem aérea comparativa entre uma ilha oceânica e um fragmento florestal em matriz agrícola.  
-07:00 – 14:00,2. Intuição e Modelo de Equilíbrio Dinâmico,"Analogia da festa, taxas de imigração ( \$I\$ ) e extinção ( \$E\$ ), equilíbrio ( \$S^\$ ),  turnover  ( \$T^\$ ), relação espécie-área ( \$S \= c A^z\$ ),  pool  regional.",Gráfico clássico de MacArthur & Wilson (1967) destacando as curvas de imigração/extinção e o ponto  \$S^\*\$ .  
-14:00 – 19:00,3. Evidências Empíricas e Experimentos de Campo,"Defaunação por fumigação, recolonização (250 dias), estabilidade de riqueza vs. substituição (2 anos), experimento de redução de área.","Gráfico de recolonização temporal das 6 ilhas de manguezal (Simberloff & Wilson, 1969, 1970)."  
-19:00 – 25:00,4. Matriz Permeável e Avanços Contemporâneos,"Resistência da matriz, ontogenia insular, ilhas fusão-fissão glaciais, biogeografia funcional de traços, fatores antropogênicos.","Diagrama hipsométrico de variações do nível do mar (Ávila et al., 2025\) e matrizes de permeabilidade."  
-25:00 – 30:00,5. Síntese Estratégica e Conservação no Antropoceno,"Efeito de resgate, riscos de conectividade, vulnerabilidade de morcegos, débito de extinção e diretrizes para o manejo.",Esquema sintético dos 6 pilares para a conservação insular contemporânea.
+| Apresentador | Slides | Tempo | Assunto |
+| --- | --- | --- | --- |
+| 1 | 1–4 | 00:00–07:00 · 7 min | Pergunta-guia, comunidade e analogia da festa |
+| 2 | 5–7 | 07:00–14:00 · 7 min | Modelo de equilíbrio e desenho do experimento |
+| 3 | 8–11 | 14:00–22:00 · 8 min | Resultados, avanços e metacomunidade |
+| 4 | 12–19 | 22:00–30:00 · 8 min | Seis pilares e encerramento |
 
-#### 2\. Desenvolvimento Detalhado dos Blocos de Exposição Oral
+## Apresentador 1 · Slides 1–4
 
-##### Bloco 1 (00:00 – 07:00 min): Problematização Inicial e Fundamentos de Ecologia de Comunidades
+- **Slide 1 · Capa · 00:00–01:00.** Apresente o grupo e use a foto de Andros para introduzir o isolamento.
+- **Slide 2 · O que faz uma ilha ser uma ilha? · 01:00–03:00.** Pergunte por que uma ilha pequena e distante tende a ter menos espécies. Compare o oceano com a matriz em torno de um fragmento. Cite voo e transporte passivo.
+- **Slide 3 · Ecologia de comunidades · 03:00–05:00.** Defina comunidade. Diferencie riqueza (quantas espécies), composição (quais) e abundância (quantos indivíduos).
+- **Slide 4 · Analogia da festa · 05:00–07:00.** Distância dificulta chegadas. Uma casa menor favorece saídas. Associe chegada e saída à imigração e à extinção local. Taxas iguais estabilizam o total enquanto os convidados mudam.
 
-* **Objetivo da Exposição** : Capturar a atenção da banca através de um problema biogeográfico concreto, estabelecendo as definições fundamentais de comunidade e de ecologia de comunidades, os tipos de pergunta que se estudam, **metacomunidade** e sua relação com **metapopulação** e conservação, e distinguindo ilhas oceânicas de ilhas de habitat.
+**Passagem** — “Como MacArthur e Wilson transformaram essa ideia em um modelo testável?”
 
-###### *Guia de Fala do Palestrante*
+## Apresentador 2 · Slides 5–7
 
-"Cumprimento a banca e os presentes. Gostaria de iniciar nossa exposição com uma indagação ecológica fundamental: **por que uma ilha pequena e distante tem menos espécies do que uma ilha grande e perto do continente?** (também: por que a riqueza varia tanto entre locais?) Ao observarmos um ecossistema, nos deparamos com perguntas centrais da Ecologia de Comunidades: quais espécies estão presentes, por que algumas mantêm populações abundantes enquanto outras permanecem raras, e de que forma o isolamento e as perturbações ambientais alteram essa coexistência.  
-Quando analisamos sistemas insulares, a tendência inicial é pensar exclusivamente em ilhas oceânicas cercadas por água. Contudo, conceitualmente, uma 'ilha' é definida pela descontinuidade do habitat adequado. Um lago, o topo de uma montanha, uma caverna ou um fragmento florestal inserido em uma matriz agrícola ou urbana funcionam, sob a ótica ecológica, como sistemas insulares. A diferença crucial reside na natureza da barreira: enquanto o oceano representa uma barreira física intensa para a maioria dos organismos terrestres, as ilhas de habitat terrestres são circundadas por matrizes com variados graus de permeabilidade.  
-Na literatura moderna, como destacam as revisões de Matthews e Triantis, a comunidade insular não pode ser vista como um agrupamento estático. A presença de uma espécie resulta da interação entre a capacidade de dispersão, o estabelecimento, as interações bióticas, a extinção local e, em escalas macroevolutivas, a especiação. Para explicar a montagem dessas comunidades, a ecologia transita entre a seleção de espécies pelo ambiente, os efeitos de massa derivados de fluxos de dispersão e a dinâmica neutra, na qual as espécies são tratadas como equivalentes ecológicas e a distribuição é governada por processos demográficos estocásticos.
-Definindo termos: uma **comunidade** é o conjunto de populações de espécies que coexistem numa mesma área; a **ecologia de comunidades** estuda a **composição, a diversidade, a abundância, a estrutura** e as **interações** entre elas. Entre as perguntas centrais estão: **quais espécies** ocorrem em cada local? Por que algumas são **abundantes** e outras **raras**? Como **competição, predação, mutualismo** e **condições ambientais** afetam a coexistência? Como **fragmentação** e **mudanças no uso da terra** alteram a estrutura da comunidade?
-Em escala maior, uma **metacomunidade** (Leibold et al., 2004) é um conjunto de **comunidades locais conectadas pela dispersão de múltiplas espécies que podem interagir**; a composição local não depende só do ambiente local. Há quatro perspectivas não exclusivas: **dinâmica de manchas** (colonização × competição), **seleção de espécies** (ambiente local favorece espécies adequadas), **efeitos de massa** (dispersão de fontes mantém espécies em sumidouros; source-sink + efeito de resgate) e **dinâmica neutra** (espécies equivalentes; dispersão + demografia estocástica). A metacomunidade **amplia a biogeografia de ilhas** e **generaliza a metapopulação** de uma para várias espécies.
-Finalmente, distinga **metapopulação** de **metacomunidade**: metapopulação trata populações locais de **uma mesma espécie** em manchas ligadas por dispersão, podendo **persistir regionalmente mesmo com extinção local** se houver dispersão e recolonização suficientes (Hanski, 1998); a **biogeografia de ilhas** trata a **riqueza e composição de comunidades**. Ambas sustentam a **biologia da conservação**: conectividade, matriz, **efeito de resgate**, controle de espécies exóticas e redução de extinções (Brown & Kodric-Brown, 1977)."
+- **Slide 5 · Origem da biogeografia de ilhas · 07:00–08:30.** De Darwin e Wallace ao modelo de MacArthur e Wilson. O modelo faz previsões sobre área, isolamento e riqueza.
+- **Slide 6 · Modelo de equilíbrio · 08:30–12:00.** Mostre os eixos. O isolamento reduz a imigração, e ilhas menores tendem a ter maior risco de extinção local. Com mais espécies presentes, restam menos para colonizar a ilha. Aponte a interseção **S\***, onde as taxas se igualam. A riqueza oscila em torno de S\* e a composição pode mudar. No gráfico menor, mostre que a riqueza tende a crescer com a área.
+- **Slide 7 · Experimento nos manguezais · 12:00–14:00.** Simberloff e Wilson acompanharam a recolonização de seis ilhas após a remoção da fauna de artrópodes terrestres. Explique a comparação com ilhas não tratadas.
 
-###### *Suporte Visual Sugerido (Slide 1 a 3\)*
+**Passagem** — “O número de espécies, a composição e a abundância se recuperaram no mesmo ritmo?”
 
-* **Slide 1 (Capa)** : Título da apresentação, nome do palestrante e vinculação acadêmica. Fundo escuro em tom azul oceano (\#0A2540).  
-* **Slide 2** : Diagrama conceitual contrastando uma Ilha Oceânica Verdadeira (barreira aquática rígida) e uma Ilha de Habitat Terrestre (matriz agrícola/urbana permeável). Destaque em texto para as perguntas centrais da Ecologia de Comunidades.
-* **Slide 3 (Ecologia de comunidades)** : **Definição** (comunidade = populações de espécies que coexistem numa mesma área; composição, diversidade, abundância, estrutura, interações) e **tipos de perguntas** (quais espécies; por que abundantes/raras; competição/predação/mutualismo/ambiente; fragmentação/uso da terra).
+## Apresentador 3 · Slides 8–11
 
-##### Bloco 2 (07:00 – 14:00 min): Da Intuição ao Modelo Teórico do Equilíbrio (MacArthur & Wilson)
+- **Slide 8 · Recolonização · 14:00–17:00.** Diga que o gráfico é esquemático. Em cerca de 250 dias, cinco das seis ilhas tinham riqueza semelhante à das não tratadas, com densidades ainda baixas. A mais isolada recolonizou mais devagar. No censo ao fim do segundo ano, a riqueza mudou pouco nas quatro ilhas acompanhadas, mas a composição continuou mudando.
+- **Slide 9 · Matriz e conectividade histórica · 17:00–19:00.** Uma estrada pode ser mais difícil de atravessar para algumas espécies. Use Trindade para mostrar que a escolha da área-fonte muda o resultado. No esquema glacial, aponte a união das ilhas com o mar mais baixo.
+- **Slide 10 · Traços e introduções · 19:00–20:30.** Use a dispersão como exemplo de traço e o sapo-cururu como exemplo de introdução. Ilhas podem ganhar espécies introduzidas e ficar mais parecidas entre si.
+- **Slide 11 · Metacomunidade · 20:30–22:00.** A composição local depende do ambiente e da dispersão entre comunidades. Aponte as quatro perspectivas e use os efeitos de massa como exemplo.
 
-* **Objetivo da Exposição** : Introduzir o modelo de equilíbrio dinâmico partindo de uma analogia intuitiva de acessibilidade e capacidade de suporte, formalizando em seguida as equações e curvas do modelo de MacArthur e Wilson.
+**Passagem** — “Como esses processos orientam a conservação na prática?”
 
-###### *Guia de Fala do Palestrante*
+## Apresentador 4 · Slides 12–19
 
-"**Origem da biogeografia de ilhas.** O campo tem raízes em **Charles Darwin** (Voyage of the Beagle, 1839; On the Origin of Species, 1859; observações nas Galápagos) e, sobretudo, em **Alfred Russel Wallace**, que escreveu **Island Life** (1880, sobre as causas das faunas e floras insulares) e The Geographical Distribution of Animals (1876) — muitas vezes chamado de "pai da biogeografia"; no século XX, Mayr, Darlington, Preston e Wilson lançaram novas fundações. A **formulação moderna e testável**, porém, é da **Teoria de MacArthur e Wilson**. A **biogeografia de ilhas** estuda a distribuição espacial e temporal dos organismos em ilhas e sistemas isolados, buscando padrões de riqueza, composição, substituição e endemismo."
+- **Slide 12 · Seis pilares · 22:00–22:40.** Mostre a lista e passe aos exemplos.
+- **Slide 13 · Área e heterogeneidade · 22:40–23:30.** Proteja a área, a qualidade do habitat e a variedade de micro-hábitats.
+- **Slide 14 · Conectividade funcional · 23:30–24:40.** A chegada de indivíduos pode reduzir o risco de extinção local. Explique esse efeito de resgate e mencione os riscos de propagação por corredores.
+- **Slide 15 · Traços funcionais · 24:40–25:50.** Nos morcegos caribenhos, o desmatamento se associou a menor persistência local. A relação com a massa corporal variou com a elevação e a área da ilha.
+- **Slide 16 · Histórico de perturbação · 25:50–26:40.** O histórico de uso pode explicar por que fragmentos de tamanho semelhante abrigam comunidades diferentes.
+- **Slide 17 · Débito de extinção · 26:40–27:50.** A perda de habitat pode causar extinções locais com atraso. Acompanhe as populações ao longo do tempo.
+- **Slide 18 · Monitoramento de nativas e introduzidas · 27:50–28:40.** Separe nativas de introduzidas e destaque as endêmicas entre as nativas. Acompanhe também composição e abundância.
+- **Slide 19 · Encerramento · 28:40–30:00.** Responda à pergunta inicial. Ilhas maiores tendem a abrigar mais espécies, e o isolamento dificulta chegadas. Habitat, história e traços ajudam a explicar quem chega e persiste. Agradeça e abra para perguntas.
 
-"Para compreender como essas forças interagem sem nos perdermos inicialmente em abstrações matemáticas, imaginemos uma analogia cotidiana: a dinâmica de convidados em uma festa. Se uma festa ocorre em uma localização extremamente distante e de difícil acesso, a taxa de chegada de novos convidados será baixa. Por outro lado, se a casa onde ocorre a festa for muito pequena, o desconforto e a limitação de espaço farão com que as pessoas se retirem mais rapidamente. O número total de pessoas na festa atingirá um ponto de estabilidade quando a taxa de chegada se igualar à taxa de saída. No entanto, mesmo que o número total de pessoas permaneça constante, as pessoas que estão dentro da casa continuam mudando.  
-Foi exatamente essa lógica de forças opostas que Robert MacArthur e Edward Wilson formalizaram em 1963 e 1967 ao propor a Teoria do Equilíbrio da Biogeografia de Ilhas. O modelo estabelece que a riqueza de espécies ( \$S\$ ) em uma ilha representa um equilíbrio dinâmico entre duas taxas fundamentais: a taxa de imigração ( \$I\$ ) de novas espécies e a taxa de extinção local ( \$E\$ ) das espécies instaladas.  
-A imigração é uma função inversa do isolamento: ilhas próximas à área-fonte (o  *pool*  regional de espécies) recebem uma taxa de propágulos mais elevada do que ilhas distantes. À medida que o número de espécies instaladas na ilha aumenta, a curva de imigração cai, pois a probabilidade de que um novo indivíduo chegado pertença a uma espécie ainda ausente diminui. Por sua vez, a extinção local é uma função inversa da área da ilha: ilhas menores sustentam populações menores, oferecem menor diversidade de habitats e apresentam maior vulnerabilidade a flutuações estocásticas, resultando em elevadas taxas de extinção.  
-O ponto de interseção entre as curvas de imigração e extinção define a riqueza de equilíbrio ( \$S^*\$ ). É vital ressaltar o caráter dinâmico desse equilíbrio: a igualdade entre as taxas de imigração e extinção não implica estagnação taxonômica. Ocorre um processo contínuo de substituição de espécies, denominado  turnover  ( \$T^*\$ ). A riqueza permanece constante, mas a identidade das espécies altera-se ao longo do tempo. Além disso, o padrão empírico da Relação Espécie-Área é expresso matematicamente pela equação de potência  \$S \= c A^z\$ , na qual a riqueza  \$S\$  escala com a área  \$A\$  através dos parâmetros ajustados  \$c\$  e  \$z\$ ."
+## Apoio para a arguição
 
-###### *Suporte Visual Sugerido (Slide 4, 5 e 6\)*
+- **Metapopulação e metacomunidade.** A primeira acompanha populações de uma espécie. A segunda trata da dispersão de várias espécies entre comunidades.
+- **Efeito da área.** Simberloff testou a redução da área em outro experimento, publicado em 1976. Uma relação entre área e riqueza, por si só, descreve um padrão.
+- **Matriz e história.** A resistência da matriz depende da espécie. A conectividade também muda no tempo, como mostra o exemplo dos ciclos glaciais.
 
-* **Slide 5 (Origem da biogeografia de ilhas + MacArthur & Wilson)** : **Definição** da biogeografia de ilhas e da ilha; **origem** (raízes em **Darwin** 1839/1859 e **Wallace** — *Island Life* 1880, 'pai da biogeografia'; fundações Mayr/Darlington/Preston/Wilson; **campo moderno + teoria testável: MacArthur & Wilson, 1963 + 1967**, *The Theory of Island Biogeography*); **conceitos da Teoria de MacArthur & Wilson**: imigração (I), extinção (E), equilíbrio dinâmico (S*), turnover (T*), pool regional, área, isolamento, S = cA^z; nota de que é **formulação moderna, não invenção do zero**.
-* **Slide 4** : Ilustração conceitual da 'Analogia da Festa' fazendo a correspondência direta: Distância da Casa  \$\\rightarrow\$  Isolamento da Ilha / Tamanho da Casa  \$\\rightarrow\$  Área da Ilha / Lotação Constante  \$\\rightarrow\$  Riqueza de Equilíbrio ( \$S^*\$ ) / Troca de Convidados  \$\\rightarrow\$  Turnover ( \$T^*\$ ).  
-* **Slide 6** : O gráfico cartesiano clássico do modelo de MacArthur e Wilson (1967). No eixo X, a Riqueza de Espécies ( \$S\$ ); no eixo Y, as Taxas de Imigração e Extinção. Exibição das curvas para ilhas Próximas vs. Distantes e Grandes vs. Pequenas, demarcando os diferentes pontos de equilíbrio  \$S^\*\$  e a inclinação da reta  \$S \= c A^z\$ .
+## O que estudar no resumo
 
-##### Bloco 3 (14:00 – 19:00 min): Testes Empíricos de Campo e Evidências Experimentais (Simberloff & Wilson)
+Abra o [resumo de Ecologia de Comunidades, Biogeografia de Ilhas e Conservação](ecologia_comunidades_biogeografia_ilhas.docx) e procure as seções indicadas.
 
-* **Objetivo da Exposição** : Apresentar os experimentos históricos em manguezais que validaram empiricamente as previsões do modelo de MacArthur e Wilson, destacando o rigor metodológico da defaunação e da mensuração do turnover.
-
-###### *Guia de Fala do Palestrante*
-
-"Uma teoria científica só consolida seu valor quando submetida a testes empíricos rigorosos. No final da década de 1960, Daniel Simberloff e Edward Wilson projetaram um dos experimentos mais elegantes da história da ecologia de campo para testar as previsões do modelo de equilíbrio.  
-Trabalhando em seis pequenas ilhas de manguezal formadas por  *Rhizophora mangle*  na Baía da Flórida, os pesquisadores realizaram a remoção completa da fauna de artrópodes terrestres por meio de fumigação controlada. Esse desenho experimental permitiu acompanhar diretamente a recolonização em tempo real a partir do zero, eliminando as inferências indiretas de estudos observacionais.  
-Os resultados publicados em 1969 revelaram que, aproximadamente 250 dias após a defaunação, cinco das seis ilhas haviam recuperado um número de espécies extremamente próximo ao patamar pré-fumigação. A ilha mais distante da costa apresentou a taxa de recolonização mais lenta, confirmando rigorosamente a previsão de que o isolamento reduz a taxa de imigração. Contudo, Simberloff e Wilson notaram um detalhe fundamental: embora a riqueza numérica tenha se restabelecido rapidamente, a abundância populacional total ainda permanecia abaixo dos níveis normais, demonstrando que a recomposição da estrutura demográfica exige escalas de tempo mais longas.  
-No monitoramento subsequente de dois anos, publicado em 1970, os autores observaram que a riqueza de espécies nas ilhas permaneceu estável, mas a identidade das espécies presentes continuava mudando. Esse achado forneceu a primeira comprovação experimental direta do  *turnover*  ou renovação estocástica de espécies em condições naturais. Mais tarde, em 1976, Simberloff testou experimentalmente o efeito da área ao reduzir fisicamente o tamanho de oito ilhas de manguezal, confirmando que a diminuição da área força a comunidade a se reorganizar em direção a um novo ponto de equilíbrio com menor riqueza."
-
-###### *Suporte Visual Sugerido (Slide 7 e 8\)*
-
-* **Slide 7** : Fotografia histórica e esquema metodológico do experimento de Simberloff & Wilson (1969) nas ilhas de manguezal da Flórida (técnica de tenda e fumigação).  
-* **Slide 8** : Gráfico original de recolonização temporal (Dias pós-defaunação vs. Número de Espécies de artrópodes) para as ilhas monitoradas (ST2, E1, E2, E3, E7, E9), destacando a curva assintótica atingida por volta dos 250 dias e o atraso na ilha distante.
-
-##### Bloco 4 (19:00 – 25:00 min): Ilhas de Habitat, Matriz Permeável e Avanços Contemporâneos
-
-* **Objetivo da Exposição** : Expandir a teoria clássica para além de suas premissas originais, incorporando a resistência da matriz em paisagens terrestres, a dinâmica geológica de longo prazo, a biogeografia funcional e os impactos do Antropoceno.
-
-###### *Guia de Fala do Palestrante*
-
-"Embora o modelo de MacArthur e Wilson e os experimentos de Simberloff e Wilson constituam marcos fundamentais, a biogeografia insular contemporânea reconhece que área e distância linear não explicam a totalidade dos padrões observados. Quando transpomos a teoria para ilhas de habitat em ambientes terrestres fragmentados, a matriz circundante desempenha um papel determinante.  
-Conforme argumenta Tom Matthews em suas revisões sobre ilhas de habitat, a matriz que separa os fragmentos — seja ela uma pastagem, uma monocultura, uma estrada ou uma área urbana — apresenta graus de resistência altamente heterogêneos. A conectividade efetiva depende da resposta específica de cada organismo à matriz. Além disso, a presença de espécies em fragmentos terrestres pode ser sustentada por efeitos de massa e dinâmicas de fonte-sumidouro, onde indivíduos oriundos de áreas preservadas mantêm populações em locais onde a taxa de reprodução líquida é negativa. O estudo clássico de Brown e Dinsmore com aves de áreas úmidas exemplifica essa complexidade: os autores encontraram a relação espécie-área esperada, mas não confirmaram maior extinção nas menores ilhas, alertando que a correlação  \$S \= c A^z\$ , isoladamente, não valida todos os mecanismos do modelo dinâmico. Da mesma forma, análises de gastrópodes prosobrânquios em ilhas do Atlântico Sudoeste por Barroso e colaboradores mostraram que enquanto Fernando de Noronha se ajusta ao equilíbrio clássico, ilhas como Trindade e Atol das Rocas apresentam desvios devidos à idade geológica e cadeias de montes submarinos.  
-As ampliações teóricas do século XXI estenderam a dimensão temporal e biológica do modelo. Whittaker, Triantis e Ladle propuseram a Teoria Dinâmica Geral para Ilhas Oceânicas, integrando a ontogenia insular — o ciclo de vida de ilhas vulcânicas que emergem, crescem, sofrem erosão e afundam — com a especiação evolutiva. No âmbito marinho, Ávila e colaboradores (2025) introduziram o modelo de ilhas de 'fusão-fissão' sob ciclos glaciais: durante períodos de nível do mar baixo no Pleistoceno, plataformas rasas conectavam ilhas vizinhas, criando pontes terrestres que disappearance com a elevação do nível do mar no Holoceno. Essa dinâmica demonstra que a distância atual entre ilhas não reflete necessariamente a conectividade histórica.  
-Paralelamente, a biogeografia funcional, impulsionada por trabalhos como os de Schrader, desloca o foco do simples número de espécies para os traços funcionais dos organismos — como capacidade de dispersão, massa corporal, tipo de semente e tolerância fisiológica. Por fim, autores como Helmus, Behm e Gleditsch contemporizam a teoria para o Antropoceno, demonstrando que o tráfego global e o comércio alteram artificialmente as taxas de imigração através da introdução de espécies exóticas, podendo inflar a riqueza local enquanto degradam a biotas nativas e causam homogeneização biótica.
-Conectando escalas para a conservação: a biogeografia de ilhas raciocina sobre **comunidades** em ilhas/fragmentos; a **metapopulação** raciocina sobre **uma mesma espécie** em manchas ligadas por dispersão, podendo **persistir regionalmente mesmo com extinção local** se houver dispersão e recolonização suficientes (Hanski, 1998); a **metacomunidade** generaliza ambos. Na prática isso reforça as diretrizes de conservação: manter **área e qualidade de habitat**, **conectividade funcional da matriz**, permitir **recolonização** e **efeito de resgate**, sem ignorar riscos da conectividade (patógenos, invasoras, fogo), e **monitorar nativas, endêmicas e exóticas** separadamente."
-
-###### *Suporte Visual Sugerido (Slide 9 e 10\)*
-
-* **Slide 9** : Esquema comparativo de Permeabilidade da Matriz (Matthews, 2021\) e o Diagrama Hipsométrico de ilhas de Fusão-Fissão (Ávila et al., 2025\) mostrando a oscilação da linha da costa entre o LGM (Último Máximo Glacial) e o presente.  
-* **Slide 10** : Painel comparativo sintetizando a Biogeografia Funcional (traços de espécies vs. riqueza taxonômica) e a curva de alteração de imigração no Antropoceno (Gleditsch et al., 2022).
-
-##### Bloco 5 (25:00 – 30:00 min): Síntese Estratégica para Conservação e Encerramento do Seminário
-
-* **Objetivo da Exposição** : Traduzir os arcabouços teóricos e empíricos em diretrizes concretas para o planejamento de conservação em paisagens fragmentadas, sintetizando os seis pilares de manejo e encerrando a sustentação oral.
-
-###### *Guia de Fala do Palestrante*
-
-"Para encerrarmos nossa exposição oral e abrirmos o espaço para a arguição da banca, é preciso responder à provocação central: de que forma a biogeografia de ilhas orienta as decisões de conservação da biodiversidade no mundo real?  
-A teoria nos ensina que a conservação não pode ser reduzida a prescrições simplistas de tamanho de reserva. Embora grandes fragmentos sejam vitais por sustentarem populações maiores e reduzirem o risco de extinção demográfica, a conectividade funcional desempenha um papel igualmente crítico. O efeito de resgate, descrito por Brown e Kodric-Brown, ocorre quando a imigração contínua repõe indivíduos em populações pequenas, prevenindo a extinção local. Contudo, o manejo da conectividade exige cautela: corredores ecológicos também podem atuar como vetores para a dispersão de patógenos, espécies exóticas invasoras e propagação de incêndios.  
-A aplicação prática da biogeografia de ilhas à conservação no Antropoceno deve integrar seis pilares fundamentais:
-
-1. **Área e Heterogeneidade** : Preservar a variabilidade de microhabitats para maximizar a capacidade de suporte.  
-2. **Conectividade Funcional e Matriz** : Manejar a qualidade da matriz agrícola ou urbana para reduzir a resistência ao deslocamento das espécies nativas.  
-3. **Traços Funcionais e Especificidades Biológicas** : Reconhecer que a vulnerabilidade varia entre grupos taxonômicos. O estudo recente de Rayfield e colaboradores (2026) com 479 populações de morcegos caribenhos demonstrou que a sobrevivência a eventos de desmatamento interage fortemente com a massa corporal e a elevação do terreno, provando que respostas à área não são lineares.  
-4. **Histórico de Perturbação e Trajetória da Paisagem** : Considerar a idade da fragmentação e os legados de uso do solo.  
-5. **Manejo do Débito de Extinção** : Identificar fragmentos que ainda abrigam espécies nativas ou endêmicas, mas cujas populações já estão abaixo do limiar de viabilidade demográfica devido à perda de área passada, prevendo extinções futuras atrasadas.  
-6. **Distinção Taxonômica no Monitoramento** : Separar rigorosamente espécies nativas, endêmicas e exóticas introduzidas nas contagens de riqueza.
-
-Em síntese, a Teoria do Equilíbrio de MacArthur e Wilson permanece como uma das estruturas conceituais mais poderosas da ecologia. Quando enriquecida pelos testes empíricos de Simberloff, pela análise da matriz e pelas abordagens funcionais e evolutivas modernas, ela nos fornece a base necessária para planejar paisagens sustentáveis. Agradeço a atenção da banca e coloco-me à disposição para a sessão de arguição."
-
-###### *Suporte Visual Sugerido (Slide 11, 12 e 13\)*
-
-* **Slide 11 (Metacomunidade)** : **Definição** (comunidades locais ligadas por dispersão de múltiplas espécies que interagem; Leibold et al., 2004), **quatro perspectivas** (dinâmica de manchas; seleção de espécies; efeitos de massa; dinâmica neutra) e **relação com metapopulação** (1→N espécies; generaliza) **e com conservação** (matriz, conectividade, pool regional, efeito de resgate).
-* **Slide 12** : Infográfico dos 'Seis Pilares da Conservação Insular Contemporânea' (Área, Matriz, Traços, Histórico, Débito de Extinção e Monitoramento Distintivo).  
-* **Slide 13 (Conclusão)** : Frase síntese da apresentação, lista de referências bibliográficas fundamentais (MacArthur & Wilson, Simberloff & Wilson, Matthews, Ávila et al., Schrader, Rayfield et al.) e agradecimento final.
-
-#### 3\. Referências Bibliográficas do Roteiro
-
-* Ávila, S. P. et al. (2025). Extending the Sea-Level Sensitive dynamic model of marine island biogeography to include fusion-fission islands.  *Frontiers of Biogeography* , 18, e141200.  
-* Barroso, C. X. et al. (2016). Prosobranch gastropods of Southwestern Atlantic oceanic islands.  *Journal of Marine Biology* .  
-* Brown, J. H., & Kodric-Brown, A. (1977). Turnover rates in insular biogeography: effect of immigration on extinction.  *Ecology* , 58(2), 445-449.  
-* Brown, M., & Dinsmore, J. J. (1988). Implications of habitat island theory for wetland bird management.  *The Journal of Wildlife Management* , 52(3), 443-447.  
-* Gleditsch, J. M. et al. (2022). Contemporizing island biogeography theory with anthropogenic drivers of species richness.  *Global Ecology and Biogeography* .  
-* Helmus, M. R., & Behm, J. E. (2025). Anthropocene island biogeography: overview of a contemporized theory.  *Reference Module in Earth Systems and Environmental Sciences* .  
-* Hubbell, S. P. (2001).  *The Unified Neutral Theory of Biodiversity and Biogeography* . Princeton University Press.  
-* MacArthur, R. H., & Wilson, E. O. (1963). An equilibrium theory of insular zoogeography.  *Evolution* , 17(4), 373-387.  
-* MacArthur, R. H., & Wilson, E. O. (1967).  *The Theory of Island Biogeography* . Princeton University Press.  
-* Matthews, T. J. (2021). On the biogeography of habitat islands: the importance of matrix effects, noncore species, and source-sink dynamics.  *The Quarterly Review of Biology* , 96(2), 73-104.  
-* Rayfield, K. M. et al. (2026). Interactions between intrinsic and extrinsic factors shape island bat survival and extirpation in a global extinction hotspot.  *Evolutionary Journal of the Linnean Society* , 5(1), kzag014.  
-* Schrader, J. (2021). A roadmap to plant functional island biogeography.  *Biological Reviews* , 96(6), 2851-2870.  
-* Schrader, J. (2026). Trait-based island biogeography as a tool for studying future ecological communities.  *New Phytologist* , 249(2), 751-757.  
-* Simberloff, D. S. (1976). Experimental zoogeography of islands: effects of island size.  *Ecology* , 57(4), 629-648.  
-* Simberloff, D. S., & Wilson, E. O. (1969). Experimental zoogeography of islands: the colonization of empty islands.  *Ecology* , 50(2), 278-296.  
-* Simberloff, D. S., & Wilson, E. O. (1970). Experimental zoogeography of islands: a two-year record of colonization.  *Ecology* , 51(5), 934-937.  
-* Whittaker, R. J., Triantis, K. A., & Ladle, R. J. (2008). A general dynamic theory of oceanic island biogeography.  *Journal of Biogeography* , 35, 977-994.
-
-##### Referências adicionais (obrigatórias)
-* Leibold, M. A. et al. (2004). The metacommunity concept: a framework for multi-scale community ecology.  *Ecology Letters* , 7, 601-613.
-* Hanski, I. Metapopulation dynamics.  *Nature* , 396, 41-49, 1998.
-* Wallace, A. R. (1880).  *Island Life: The Phenomena and Causes of Insular Faunas and Floras* . Macmillan.
-* Darwin, C. (1859).  *On the Origin of Species* . Murray.
-
-#### Notas de condução (conceitos da Sugestão de Ensino aplicáveis)
-- **Ordem invertida**: problema → intuição → teoria → exemplo real → aplicação (não teoria→exemplo→aplicação).
-- **Problema-primeiro**; **exemplo concreto antes de abstração**; **linguagem próxima do ensino médio**.
-- **Analogia da festa em slide próprio**, **antes** do gráfico; **não começar com gráfico** (lógica verbal primeiro).
-- **Não começar com metacomunidade/metapopulação**; **área + isolamento primeiro**; metacomunidade no **fim como conexão** (mantendo cobertura).
-- **Teoria = ponto de partida, não verdade absoluta / não receita**; área+isolamento não explicam tudo.
-- **Sem avaliação**: fechamento = pergunta discursiva/aberta para arguição, não nota.
-* Qin, H. et al. (2026). Distinguishing the direct and indirect effects of island area and isolation in regulating plant disease and herbivory in tropical islands.  *Ecology Letters* , 29(3).
-* Tu, W. et al. (2026). Invasive predator reshapes island trophic network and biogeography.  *Current Biology* , 36(4).
-* Larrue, S. Distribution of native plants and birds on 27 remote Tuamotu atolls (South Pacific Ocean): a contribution to the island species-area relationship.  *Physical Geography* , 45(2), 402-415, 2024.
+| Apresentador | Seções do resumo | Foco da leitura |
+| --- | --- | --- |
+| **1 · Slides 1–4** | **1** (trecho antes de 1.1), **2** e o final da **3** | Distinguir riqueza, composição e abundância. Explicar a diferença entre ilha oceânica e ilha de habitat. No final da seção 3, foque no equilíbrio e na troca de espécies para amarrar a analogia da festa do slide 4. |
+| **2 · Slides 5–7** | **3**, **4.1–4.3** e o início da **5.1** | Explicar as curvas de imigração e extinção, o ponto de equilíbrio e a relação espécie–área. Na 5.1, concentre-se no desenho do experimento e deixe os resultados para a fala seguinte. |
+| **3 · Slides 8–11** | **5.1–5.2**, **6**, **7** e **1.1** | Na 5.1–5.2, leia os resultados de recolonização. Na 6, foque na matriz e no caso dos gastrópodes. Na 7, leia os trechos sobre nível do mar, traços funcionais e Antropoceno. Termine com as quatro perspectivas de metacomunidade na 1.1. |
+| **4 · Slides 12–19** | **8** (a partir do parágrafo “Na conservação”) e **9** | Estude os seis pilares, com atenção ao efeito de resgate, ao caso dos morcegos, ao débito de extinção e ao monitoramento. Use a conclusão da seção 9 para retomar a pergunta inicial. |
