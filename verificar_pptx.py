@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verifica deck.pptx: limites do slide, estouro estimado de texto,
+"""Verifica docs/deck.pptx: limites do slide, estouro estimado de texto,
 palavras-chave por slide e conformidade com as regras do seminário."""
 import math
 import re
@@ -33,7 +33,7 @@ def est_lines(text, width_px, size_px):
 
 
 def main():
-    prs = Presentation(HERE + "/deck.pptx")
+    prs = Presentation(HERE + "/docs/deck.pptx")
     problemas, avisos = [], []
     if len(prs.slides) != 10:
         problemas.append("esperado 10 slides, encontrado %d" % len(prs.slides))

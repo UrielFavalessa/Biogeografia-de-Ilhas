@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gera deck.pptx — versão PowerPoint nativa e editável do deck reveal.js.
+"""Gera docs/deck.pptx — versão editável de 10 slides.
 
 Recria as 10 telas com shapes e texto editável; gráficos (SVG -> PNG @2x, ver
 rasterizar_graficos.py) e fotos entram como imagem. Geometria em "px de slide"
@@ -22,7 +22,7 @@ from pptx.util import Emu, Pt
 HERE = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.path.join(HERE, "assets")
 PPTX_IMG = os.path.join(ASSETS, "pptx")
-OUT = os.path.join(HERE, "deck.pptx")
+OUT = os.path.join(HERE, "docs", "deck.pptx")
 
 # ---------------------------------------------------------------- paleta
 AZUL = "0A2540"

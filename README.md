@@ -1,6 +1,6 @@
 # Apresentação — Ecologia de Comunidades, Biogeografia de Ilhas e Conservação
 
-Apresentação de 10 slides (16:9) construída a partir do **Roteiro de Seminário**, seguindo o guia de design *Ilhas Oceânicas & Dinâmica Insular*.
+Apresentação de 19 slides (16:9) construída a partir do **Roteiro de Seminário**, seguindo o guia de design *Ilhas Oceânicas & Dinâmica Insular*.
 
 ## Como apresentar
 
@@ -33,10 +33,13 @@ slides/
 ├── fonts/                ← woff2 das fontes
 ├── vendor/               ← reveal.js 5.1 (local)
 ├── assets/               ← 7 fotos (Wikimedia) + 7 gráficos SVG
-├── deck.pptx             ← versão PowerPoint (texto editável)
-├── gerar_pptx.py         ← regenera o deck.pptx
-├── rasterizar_graficos.py← SVG → PNG @2x (para o .pptx)
-├── verificar_pptx.py     ← valida limites, texto e conformidade
+├── biogeografia_de_ilhas.pptx ← exportação dos 19 slides atuais
+├── docs/
+│   ├── biogeografia_de_ilhas.pdf ← exportação em PDF dos 19 slides
+│   └── deck.pptx         ← versão anterior de 10 slides, com texto editável
+├── gerar_pptx.py         ← regenera docs/deck.pptx
+├── rasterizar_graficos.py← SVG → PNG @2x para a versão editável
+├── verificar_pptx.py     ← valida a versão editável
 └── CREDITS.md            ← autor, licença e fonte de cada imagem
 ```
 
@@ -55,26 +58,31 @@ Para mudar curvas, números ou rótulos, altere a função correspondente em `bu
 e rode `python3 build.py`. Para ajustes pontuais de estilo, edite o `.svg` em `assets/`
 — mas note que o `build.py` sobrescreve esses arquivos.
 
-## Versão PowerPoint (`deck.pptx`)
+## Exportações da apresentação atual
 
-O mesmo deck em 16:9 nativo do PowerPoint/WPS/OnlyOffice — **título, tópicos e
-nomes editáveis**; gráficos e fotos entram como imagem (fiéis ao site).
+Os 19 slides do HTML estão disponíveis em [PowerPoint](biogeografia_de_ilhas.pptx)
+e [PDF](docs/biogeografia_de_ilhas.pdf). A exportação PowerPoint incorpora cada
+slide como uma imagem em alta resolução.
+
+## Versão editável anterior
+
+O arquivo [docs/deck.pptx](docs/deck.pptx) contém 10 slides em formato 16:9, com
+títulos, tópicos e nomes editáveis. Gráficos e fotos entram como imagem.
 
 ```bash
 python3 -m venv /tmp/venv-pptx && /tmp/venv-pptx/bin/pip install python-pptx
-/tmp/venv-pptx/bin/python gerar_pptx.py      # gera deck.pptx
+/tmp/venv-pptx/bin/python gerar_pptx.py      # gera docs/deck.pptx
 /tmp/venv-pptx/bin/python verificar_pptx.py  # limites, texto, palavras-chave
 ```
 
 - Se um **gráfico** mudar no `build.py`, rode antes `rasterizar_graficos.py`
   (converte os SVG em PNG @2x — precisa do Firefox headless).
-- Os textos do `.pptx` são espelhados manualmente do `index.template.html`:
-  depois de editar o HTML, refaça o `.pptx` e confira o `verificar_pptx.py`.
+- O conteúdo dessa versão é definido em `gerar_pptx.py`.
 - **Fontes:** o arquivo declara Montserrat + Inter. Se a máquina não as tiver,
   o PowerPoint substitui (Arial/Calibri) e o texto pode quebrar em linha
   diferente — o `verificar_pptx.py` já avalia isso com margem.
 
-## Conteúdo por slide
+## Conteúdo da versão editável anterior
 
 | #  | Slide                                                       | Bloco       |
 | -- | ----------------------------------------------------------- | ----------- |

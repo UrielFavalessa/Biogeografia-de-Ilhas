@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rasteriza os gráficos SVG do deck para PNG @2x (para uso no deck.pptx).
+"""Rasteriza os gráficos SVG do deck para PNG @2x (para uso em docs/deck.pptx).
 
 Os SVGs não carregam fontes próprias (a fonte vem do CSS da página), então cada
 gráfico é embutido num wrapper HTML que importa fonts.css antes do screenshot.
