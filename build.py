@@ -116,11 +116,20 @@ def svg_equilibrio() -> str:
     parts.append(curve(E_peq,  CORAL, 3.4))
     parts.append(curve(E_gra,  CORAL, 3.4, dash="7 5", op=0.85))
 
-    # rótulos das curvas
-    parts.append(txt(X(7), Y(I_near(7)) - 11, "I · ilha próxima", 13, TURQUESA, "middle", 600))
-    parts.append(txt(X(7), Y(I_far(7)) - 11, "I · ilha distante", 13, TURQUESA, "middle", 600, opacity="0.9"))
-    parts.append(txt(X(31), Y(E_peq(31)) - 12, "E · ilha pequena", 13, CORAL, "middle", 600))
-    parts.append(txt(X(31), Y(E_gra(31)) + 44, "E · ilha grande", 13, CORAL, "middle", 600))
+    # legenda das curvas (caixa limpa, NÃO sobre as linhas)
+    _lx, _ly, _lw, _lh = 142, 52, 196, 100
+    parts.append(f'<rect x="{_lx}" y="{_ly}" width="{_lw}" height="{_lh}" rx="8" '
+                 f'fill="#FFFFFF" stroke="#D6DEE7" stroke-width="1.3"/>')
+    _items = [("I · ilha próxima", TURQUESA, None, 0.95),
+              ("I · ilha distante", TURQUESA, "7 5", 0.75),
+              ("E · ilha pequena", CORAL, None, 1.0),
+              ("E · ilha grande", CORAL, "7 5", 0.85)]
+    for _k, (_t, _c, _dash, _op) in enumerate(_items):
+        _y = _ly + 22 + _k * 22
+        _da = f' stroke-dasharray="{_dash}"' if _dash else ''
+        parts.append(f'<line x1="{_lx+12}" y1="{_y}" x2="{_lx+38}" y2="{_y}" stroke="{_c}" '
+                     f'stroke-width="3.4"{_da} opacity="{_op}"/>')
+        parts.append(txt(_lx + 46, _y + 4, _t, 12.5, AZUL, "start", 600))
 
     # pontos de equilíbrio
     for s, nome, marca in eq:
