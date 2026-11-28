@@ -1,7 +1,6 @@
-# Deck — Ecologia de Comunidades, Biogeografia de Ilhas e Conservação
+# Apresentação — Ecologia de Comunidades, Biogeografia de Ilhas e Conservação
 
-Apresentação de 10 slides (16:9) construída a partir do **Roteiro de Seminário e Sustentação
-Oral**, seguindo o guia de design *Ilhas Oceânicas & Dinâmica Insular*.
+Apresentação de 10 slides (16:9) construída a partir do **Roteiro de Seminário**, seguindo o guia de design *Ilhas Oceânicas & Dinâmica Insular*.
 
 ## Como apresentar
 
@@ -13,14 +12,14 @@ xdg-open index.html
 npx serve .
 ```
 
-| Tecla | Ação |
-|---|---|
-| `→` `↓` `Espaço` | próximo slide |
-| `←` `↑` | slide anterior |
-| `Esc` | visão geral (todos os slides) |
-| `F` | tela cheia |
-| `B` | tela preta |
-| barra inferior | barra de progresso da sessão (30 min) |
+| Tecla                     | Ação                                 |
+| ------------------------- | -------------------------------------- |
+| `→` `↓` `Espaço` | próximo slide                         |
+| `←` `↑`             | slide anterior                         |
+| `Esc`                   | visão geral (todos os slides)         |
+| `F`                     | tela cheia                             |
+| `B`                     | tela preta                             |
+| barra inferior            | barra de progresso da sessão (30 min) |
 
 ## Estrutura
 
@@ -34,6 +33,10 @@ slides/
 ├── fonts/                ← woff2 das fontes
 ├── vendor/               ← reveal.js 5.1 (local)
 ├── assets/               ← 7 fotos (Wikimedia) + 7 gráficos SVG
+├── deck.pptx             ← versão PowerPoint (texto editável)
+├── gerar_pptx.py         ← regenera o deck.pptx
+├── rasterizar_graficos.py← SVG → PNG @2x (para o .pptx)
+├── verificar_pptx.py     ← valida limites, texto e conformidade
 └── CREDITS.md            ← autor, licença e fonte de cada imagem
 ```
 
@@ -52,20 +55,39 @@ Para mudar curvas, números ou rótulos, altere a função correspondente em `bu
 e rode `python3 build.py`. Para ajustes pontuais de estilo, edite o `.svg` em `assets/`
 — mas note que o `build.py` sobrescreve esses arquivos.
 
+## Versão PowerPoint (`deck.pptx`)
+
+O mesmo deck em 16:9 nativo do PowerPoint/WPS/OnlyOffice — **título, tópicos e
+nomes editáveis**; gráficos e fotos entram como imagem (fiéis ao site).
+
+```bash
+python3 -m venv /tmp/venv-pptx && /tmp/venv-pptx/bin/pip install python-pptx
+/tmp/venv-pptx/bin/python gerar_pptx.py      # gera deck.pptx
+/tmp/venv-pptx/bin/python verificar_pptx.py  # limites, texto, palavras-chave
+```
+
+- Se um **gráfico** mudar no `build.py`, rode antes `rasterizar_graficos.py`
+  (converte os SVG em PNG @2x — precisa do Firefox headless).
+- Os textos do `.pptx` são espelhados manualmente do `index.template.html`:
+  depois de editar o HTML, refaça o `.pptx` e confira o `verificar_pptx.py`.
+- **Fontes:** o arquivo declara Montserrat + Inter. Se a máquina não as tiver,
+  o PowerPoint substitui (Arial/Calibri) e o texto pode quebrar em linha
+  diferente — o `verificar_pptx.py` já avalia isso com margem.
+
 ## Conteúdo por slide
 
-| # | Slide | Bloco |
-|---|---|---|
-| 1 | Capa (fundo `#0A2540`) | — |
-| 2 | Ilha oceânica × ilha de habitat + pergunta-guia | 1 · 00–05 |
-| 3 | Analogia da festa → I, E, S*, T* | 2 · 05–12 |
-| 4 | Modelo de equilíbrio dinâmico + relação espécie–área | 2 · 05–12 |
-| 5 | Defaunação por fumigação (esquema do método) | 3 · 12–18 |
-| 6 | Recolonização e turnover (250–730 dias) | 3 · 12–18 |
-| 7 | Matriz permeável + fusão-fissão glacial | 4 · 18–24 |
-| 8 | Biogeografia funcional + Antropoceno | 4 · 18–24 |
-| 9 | Seis pilares da conservação | 5 · 24–30 |
-| 10 | Síntese + referências (fundo `#0A2540`) | 5 · 24–30 |
+| #  | Slide                                                       | Bloco       |
+| -- | ----------------------------------------------------------- | ----------- |
+| 1  | Capa (fundo `#0A2540`)                                    | —          |
+| 2  | Ilha oceânica × ilha de habitat + pergunta-guia           | 1 · 00–05 |
+| 3  | Analogia da festa → I, E, S*, T*                           | 2 · 05–12 |
+| 4  | Modelo de equilíbrio dinâmico + relação espécie–área | 2 · 05–12 |
+| 5  | Defaunação por fumigação (esquema do método)           | 3 · 12–18 |
+| 6  | Recolonização e turnover (250–730 dias)                  | 3 · 12–18 |
+| 7  | Matriz permeável + fusão-fissão glacial                  | 4 · 18–24 |
+| 8  | Biogeografia funcional + Antropoceno                        | 4 · 18–24 |
+| 9  | Seis pilares da conservação                               | 5 · 24–30 |
+| 10 | Síntese + referências (fundo `#0A2540`)                 | 5 · 24–30 |
 
 ## Observações acadêmicas
 
@@ -74,4 +96,3 @@ e rode `python3 build.py`. Para ajustes pontuais de estilo, edite o `.svg` em `a
   publicações citadas; valores numéricos são ilustrativos.
 - Nenhuma data ou horário é exibido; sem brasão institucional.
 - Créditos completos das fotos em `CREDITS.md`.
-# Biogeografia-de-Ilhas

@@ -1,3 +1,10 @@
-# arquivos de build — o deploy publica apenas o deck
+# arquivos de build — o deploy publica apenas o deck (HTML/CSS/assets)
 build.py
 index.template.html
+
+# geração do .pptx (não é parte do site)
+gerar_pptx.py
+verificar_pptx.py
+rasterizar_graficos.py
+deck.pptx
+assets/pptx/

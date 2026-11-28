@@ -1,0 +1,3 @@
+# recortes de foto gerados automaticamente pelo gerar_pptx.py
+# (recriados com `python3 gerar_pptx.py`; os PNG dos gráficos ficam versionados)
+assets/pptx/crop_*.jpg
