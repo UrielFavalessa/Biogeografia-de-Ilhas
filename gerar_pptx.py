@@ -711,6 +711,7 @@ def slide_10(prs):
         "Schrader, J. (2021). <i>Biological Reviews</i>, 96(6), 2851–2870.",
         "Gleditsch, J. M. et al. (2022). <i>Global Ecol. Biogeogr.</i>",
         "Ávila, S. P. et al. (2025). <i>Frontiers of Biogeography</i>, 18, e141200.",
+        "Helmus, M. R., & Behm, J. E. (2025). <i>Reference Module in Earth Systems and Environmental Sciences</i>.",
         "Rayfield, K. M. et al. (2026). <i>Evolutionary Journal of the Linnean Society</i>, 5(1).",
         "Schrader, J. (2026). <i>New Phytologist</i>, 249(2), 751–757.",
     ]
@@ -719,7 +720,8 @@ def slide_10(prs):
              [para("REFERÊNCIAS ESSENCIAIS", size=12.24, color=TURQ, bold=True,
                    spc=0.18)])
     colw = 271.0
-    for col, chunk in enumerate((refs[:8], refs[8:])):
+    mid = (len(refs) + 1) // 2               # divide as refs em 2 colunas equilibradas
+    for col, chunk in enumerate((refs[:mid], refs[mid:])):
         paras = []
         for r in chunk:
             runs = mk(r, 12.58, REFCLR)
