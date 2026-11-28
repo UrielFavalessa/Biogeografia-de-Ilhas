@@ -8,3 +8,6 @@ verificar_pptx.py
 rasterizar_graficos.py
 deck.pptx
 assets/pptx/
+
+# documentos-fonte (resumo, roteiro, sugestão de ensino) — no git, fora do deploy
+docs/
