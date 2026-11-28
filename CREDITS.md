@@ -15,6 +15,7 @@ público ou estão sob licenças livres, adequadas para uso acadêmico. Os gráf
 | `gastropode.jpg` | 9 — gastrópodes | [Littoraria angulifera (mangrove periwinkle) (Cayo Costa Island, Florida, USA) 1 (24317580895).jpg](https://commons.wikimedia.org/wiki/File:Littoraria_angulifera_(mangrove_periwinkle)_(Cayo_Costa_Island,_Florida,_USA)_1_(24317580895).jpg) | James St. John | CC BY 2.0 |
 | `s3_comunidade.jpg` | 3 — ecologia de comunidades | [Changeable hawk-eagle at a forest fragment in the Anamalai hills, India.jpg](https://commons.wikimedia.org/wiki/File:Changeable_hawk-eagle_at_a_forest_fragment_in_the_Anamalai_hills,_India.jpg) | Akshaysurendra1 | CC0 |
 | `s5_ilha.jpg` | 5 — ilha isolada | [Elephant Island by Landsat 8 (cropped).jpeg](https://commons.wikimedia.org/wiki/File:Elephant_Island_by_Landsat_8_(cropped).jpeg) | Photograph: NASA Earth Observatory image by Jesse Allen / Robert Simmon | Public domain |
+| `s11_metacomunidade.png` | 11 — metacomunidade | [Eden et al. 2022 f04.png](https://commons.wikimedia.org/wiki/File:Eden_et_al._2022_f04.png) | Eden R, Manica A, Mitchell EG (2022) Metacommunity analyses | CC BY 4.0 |
 
 ## Gráficos
 
